@@ -2,7 +2,7 @@
 
 ([Français](#code-de-conduite-30-contributor-covenant))
 
-Contributors to this repository are expected to follow this Code of Conduct. Contributors who work within government are also expected to follow the [Values and Ethics Code for the Public Sector](https://www.tbs-sct.gc.ca/pol/doc-eng.aspx?id=25049).
+Contributors to this repository are expected to follow this Code of Conduct. Contributors who work within government are also expected to follow the [Values and Ethics Code for the Public Sector](https://www.tbs-sct.canada.ca/pol/doc-eng.aspx?id=25049).
 
 In this document, "Community Moderators" and "Community Managers" mean the project team: the Canada.ca Experience Office.
 
@@ -106,7 +106,7 @@ Changes made to the original text: we added the introduction above, named the pr
 
 ([English](#contributor-covenant-30-code-of-conduct))
 
-Les personnes qui contribuent à ce dépôt doivent respecter le présent Code de conduite. Celles qui travaillent au sein du gouvernement doivent aussi respecter le [Code de valeurs et d'éthique du secteur public](https://www.tbs-sct.gc.ca/pol/doc-fra.aspx?id=25049).
+Les personnes qui contribuent à ce dépôt doivent respecter le présent Code de conduite. Celles qui travaillent au sein du gouvernement doivent aussi respecter le [Code de valeurs et d'éthique du secteur public](https://www.tbs-sct.canada.ca/pol/doc-fra.aspx?id=25049).
 
 Dans ce document, la « modération de la communauté » et les « responsables de la communauté » désignent l'équipe du projet : le Bureau de l'expérience Canada.ca.
 

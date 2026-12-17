@@ -46,7 +46,7 @@ Rules for every change:
 
 ## Build the site locally
 
-1. Install Ruby `4.0.4` (see `.ruby-version`).
+1. Install the Ruby version in `.ruby-version`.
 2. Run `bundle install`.
 3. Run `bundle exec rake build`. The result is in `_site/en/` and `_site/fr/`.
 
@@ -116,7 +116,7 @@ Règles pour tous les changements :
 
 ### Générer le site localement
 
-1. Installez Ruby `4.0.4` (voir `.ruby-version`).
+1. Installez la version de Ruby indiquée dans `.ruby-version`.
 2. Exécutez `bundle install`.
 3. Exécutez `bundle exec rake build`. Le résultat se trouve dans `_site/en/` et `_site/fr/`.
 
