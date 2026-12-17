@@ -29,8 +29,8 @@ Set these three GitHub repository variables.
 | Variable | Format | Example |
 | --- | --- | --- |
 | `PREVIEW_HOST_REPO` | `owner/repo:EN_DIR,FR_DIR` | `gc-proto/gc-proto.github.io:design,conception` |
-| `PUBLISH_REPO_EN` | `owner/repo[:subpath]` | `gc-proto/design-live` |
-| `PUBLISH_REPO_FR` | `owner/repo[:subpath]` | `gc-proto/conception-live` |
+| `PUBLISH_REPO_EN` | `owner/repo[:subpath]` | `gc-proto/design-system-production` |
+| `PUBLISH_REPO_FR` | `owner/repo[:subpath]` | `gc-proto/systeme-conception-production` |
 
 The preview host serves its `main` branch from the root of a GitHub Pages site. Set both language directories to distinct paths.
 
