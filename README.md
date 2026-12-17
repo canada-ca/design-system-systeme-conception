@@ -43,7 +43,7 @@ Set the `PUBLISH_APP_ID` secret to the GitHub App client ID. Set `PUBLISH_APP_PR
 
 ## Local build
 
-1. Install and select Ruby `4.0.4`.
+1. Install and select Ruby `4.0.10`.
 2. Run `bundle install`.
 3. Run `bundle exec rake build` to build `_site/en/` and `_site/fr/`.
 
