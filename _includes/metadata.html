@@ -1,0 +1,135 @@
+{%- comment -%}
+  Staging-only anti-indexing (FR-4): emit robots noindex meta when the staging
+  flag is set. Driven entirely by _config.staging.yml so production is untouched.
+{%- endcomment -%}
+{%- if site.staging -%}
+<meta name="robots" content="noindex, nofollow" />
+{%- endif -%}
+
+{%- assign url_base = site.origins[site.lang] -%}
+{%- assign alt_href = site.origins[site.other_lang] | append: '/' -%}
+{%- if page.altLangPage -%}
+  {%- assign alt_path = page.altLangPage -%}
+  {%- if alt_path contains '://' -%}
+    {%- assign alt_path = alt_path | split: '/' | last | prepend: '/' -%}
+  {%- endif -%}
+  {%- assign alt_path = alt_path | remove: '.html' | append: '.html' -%}
+  {%- assign alt_href = alt_href | append: site.sections[site.other_lang] | append: alt_path -%}
+{%- endif -%}
+<link rel="canonical" href="{{ page.url | prepend: url_base }}" />
+<link rel="alternate" href="{{ alt_href }}" hreflang="{{ i18nText-altLang }}" />
+
+{%- if page.description %}
+<meta name="description" content="{{ page.description }}" />
+<meta property="og:description" content="{{ page.description }}" />
+{% elsif site.description %}
+<meta name="description" content="{{ site.description[ page.language ] }}" />
+{%- endif -%}
+<meta name="dcterms.title" content="{{ page.title }}"/>
+{%- if page.description %}
+<meta name="dcterms.description" content="{{ page.description }}"/>
+{%- elsif site.description %}
+<meta name="dcterms.description" content="{{ site.description[ page.language ] }}" />
+{%- endif %}
+{%- if page.author %}
+<meta name="dcterms.creator" content="{{ page.author }}"/>
+<meta name="author" content="{{ page.author }}"/>
+{% elsif site.author %}
+<meta name="dcterms.creator" content="{{ site.author[ page.language ] }}"/>
+<meta name="author" content="{{ site.author[ page.language ] }}" />
+{%- endif %}
+<meta name="dcterms.accessRights" content="2"/>
+<meta name="gcaaterms.sitename" content="{{ site.analytics.provider.adobe.gcaaterms }}"/>
+<meta name="dcterms.language" title="ISO639-2/T" content="{{ site.language[ page.language ] | downcase | truncate: 3, '' }}"/>
+{%- if page.subject %}
+<meta name="dcterms.subject" title="gccore" content="{{ page.subject }}"/>
+{%- endif %}
+<meta name="dcterms.issued" title="W3CDTF" content="{{ page.date }}"/>
+<meta name="dcterms.modified" title="W3CDTF" content="{% if page.dateModified %}{{ page.dateModified }}{% else %}{{ page.date }}{%- endif -%}"/>
+<meta name="generator" content="Jekyll v{{ jekyll.version }}" />
+{%- if page.title %}
+<meta property="og:title" content="{{ page.title }}" />
+<meta property="twitter:title" content="{{ page.title }}" />
+{%- endif %}
+<meta property="og:locale" content="{{ page.language | append: '_CA' }}" />
+<meta property="og:url" content="{{ url_base }}{{ page.url }}" />
+{%- if page.image %}
+	{%- capture ogimage -%}{{ site.section | prepend: '/' }}/images/{{ page.date | date: "%F" | prepend: "og-" }}.png{%- endcapture -%}
+	{%- assign file_exists = site.static_files | where: "path", ogimage -%}
+	{%- if file_exists[0].path %}
+	<meta property="og:image" content="{{ url_base }}{{ ogimage }}" />
+	<meta property="twitter:image" content="{{ url_base }}{{ ogimage }}" />
+	{%- else %}
+<meta property="og:image" content="{{ url_base }}/{{ site.section }}/images/thumbs/{{ page.date | date: "%F" }}.png" />
+<meta property="twitter:image" content="{{ url_base }}/{{ site.section }}/images/thumbs/{{ page.date | date: "%F" }}.png" />
+	{%- endif %}
+	{%- if page.image.height %}
+<meta property="og:image:height" content="{{ page.image.height }}" />
+	{%- endif %}
+	{%- if page.image.width %}
+<meta property="og:image:width" content="{{ page.image.width }}" />
+	{%- endif %}
+	{%- if page.image.alt %}
+<meta property="og:image:alt" content="{{ page.image.alt }}" />
+	{%- endif %}
+<meta name="twitter:card" content="{{ page.twitter.card | default: site.twitter.card | default: "summary_large_image" }}" />
+  {%- else %}
+<meta name="twitter:card" content="summary" />
+{%- endif %}
+{%- if page.image.alt %}
+<meta name="twitter:image:alt" content="{{ page.image.alt }}" />
+{%- endif %}
+{%- if page.date %}
+<meta property="og:type" content="article" />
+<meta property="article:published_time" content="{{ page.date | date_to_xmlschema }}" />
+{%- else %}
+<meta property="og:type" content="website" />
+{%- endif %}
+{%- if site.title %}
+<meta property="og:site_name" content="{%- if page.section-title -%} {{ page.section-title }} {%- else -%} {{ site.title[ page.language ] }} {%- endif -%}" /> <!-- Temporary fix specific for Research summaries 2022-12-22 -->
+{%- endif -%}
+{%- if paginator.previous_page %}
+<link rel="prev" href="{{ paginator.previous_page_path | absolute_url }}" />
+{%- endif %}
+{%- if paginator.next_page %}
+<link rel="next" href="{{ paginator.next_page_path | absolute_url }}" />
+{%- endif -%}
+{%- if site.twitter -%}
+<meta name="twitter:site" content="@{{ site.twitter.username | remove:'@' }}" />
+  {%- if page.author.twitter -%}
+<meta name="twitter:creator" content="@{{ page.author.twitter | remove:'@' }}" />
+  {%- endif -%}
+{%- endif -%}
+{%- if site.facebook -%}
+  {%- if site.facebook.admins -%}
+<meta property="fb:admins" content="{{ site.facebook.admins }}" />
+  {%- endif -%}
+  {%- if site.facebook.publisher -%}
+<meta property="article:publisher" content="{{ site.facebook.publisher }}" />
+  {%- endif -%}
+  {%- if site.facebook.app_id -%}
+<meta property="fb:app_id" content="{{ site.facebook.app_id }}" />
+  {%- endif -%}
+{%- endif -%}
+{%- if site.webmaster_verifications %}
+  {%- if site.webmaster_verifications.google %}
+<meta name="google-site-verification" content="{{ site.webmaster_verifications.google }}" />
+  {%- endif %}
+  {%- if site.webmaster_verifications.bing %}
+<meta name="msvalidate.01" content="{{ site.webmaster_verifications.bing }}" />
+  {%- endif %}
+  {%- if site.webmaster_verifications.yandex %}
+<meta name="yandex-verification" content="{{ site.webmaster_verifications.yandex }}" />
+  {%- endif %}
+  {%- if site.webmaster_verifications.baidu %}
+<meta name="baidu-site-verification" content="{{ site.webmaster_verifications.baidu }}" />
+  {%- endif %}
+  {%- if site.webmaster_verifications.facebook %}
+<meta name="facebook-domain-verification" content="{{ site.webmaster_verifications.facebook }}" />
+  {%- endif %}
+{%- elsif site.google_site_verification %}
+  <meta name="google-site-verification" content="{{ site.google_site_verification }}" />
+{%- endif %}
+{%- if page.layout == "post" %}
+{% include json-ld-page.html %}
+{%- endif %}

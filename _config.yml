@@ -1,2 +1,121 @@
-markdown: kramdown
+# Site settings
+analytics:
+  provider:
+    adobe:
+      tracking_id: "be5dfd287373/0127575cd23a/launch-f7c3e6060667"
+      service: "ESDC-EDSC"
+      gcaaterms: "ESDC-EDSC_CanadacaBlog-BlogueCanadaca"
+    google:
+      tracking_id: "GTM-KMVB8C2"
+author:
+  en: Employment and Social Development Canada
+  fr: Emploi et Développement social Canada
 baseurl: ""
+emails:
+  dto: dsd.ceo-bec.dsn@servicecanada.gc.ca
+description:
+  en: Evidence and insights from the Canada.ca team.
+  fr: Validations et perspectives de l'équipe Canada.ca.
+language:
+  en: English
+  fr: Français
+title:
+  en: Canada.ca blog
+  fr: Blogue de Canada.ca
+hosts:
+  en: https://design.canada.ca
+  fr: https://conception.canada.ca
+sections:
+  en: blog
+  fr: blogue
+markdown: kramdown
+
+# Files excluded from Jekyll builds
+exclude:
+- .editorconfig
+- .jekyll-cache
+- .gitignore
+- .github
+- "*.gpg"
+- "*.tmp"
+- _staging
+- CODE_OF_CONDUCT.md
+- CONTRIBUTING.md
+- CNAME
+- docs
+- gcweb-jekyll.gemspec
+- Gemfile
+- Gemfile.lock
+- LICENSE*
+- node_modules
+- screenshot.png
+- SECURITY.md
+- Rakefile
+- README.md
+- vendor/*
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+      pageclass: "cnt-wdth-lmtd"
+  - scope:
+      path: ""
+      type: posts
+    values:
+      image: true
+      layout: post
+  - scope:
+      path: "blog"
+    values:
+      breadcrumbs:
+      - title: "About Canada.ca"
+        link:  "https://www.canada.ca/en/government/about-canada-ca.html"
+      contextualFooter:
+        title: Canada.ca Experience Office (CEO)
+        links:
+          - url: "/blog/contact-us.html"
+            text: Contact us
+      language: "en"
+      script: "/blog/js/url-swap.js"
+  - scope:
+      path: "blogue"
+    values:
+      breadcrumbs:
+      - title: "À propos de Canada.ca"
+        link:  "https://www.canada.ca/fr/gouvernement/a-propos-canada-ca.html"
+      contextualFooter:
+        title: Bureau de l’expérience Canada.ca (BEC)
+        links:
+          - url: "/blogue/contactez-nous.html"
+            text: Contactez-nous
+      language: "fr"
+      script: "/blogue/js/url-swap.js"
+  - scope:
+      path: "blog"
+      type: "posts"
+    values:
+      breadcrumbs:
+      - title: "About Canada.ca"
+        link:  "https://www.canada.ca/en/government/about-canada-ca.html"
+      - title: Canada.ca blog
+        link: "/blog/"
+        type: "Blog"
+      css: "/blog/css/custom.css"
+  - scope:
+      path: "blogue"
+      type: "posts"
+    values:
+      breadcrumbs:
+      - title: "À propos de Canada.ca"
+        link:  "https://www.canada.ca/fr/gouvernement/a-propos-canada-ca.html"
+      - title: Blogue de Canada.ca
+        link: "/blogue/"
+        type: "Blog"
+      css: "/blogue/css/custom.css"
+plugins:
+  - jekyll-remote-theme
+
+# Bump this pin deliberately after testing both languages.
+remote_theme: wet-boew/gcweb-jekyll@7f46596c1f092ed537bbe46ae790f37980818168

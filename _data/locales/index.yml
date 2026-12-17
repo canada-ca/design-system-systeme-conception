@@ -1,0 +1,27 @@
+intro:
+  en: "As of December 17, 2025 we have resumed publishing. We have also shared our work through the <a href=\"https://digital.canada.ca/blog/\">Canadian Digital Service (CDS) blog</a>."
+  fr: "Depuis le 17 décembre 2025, nous avons repris nos publications. Nous avons également partagé notre travail sur le <a href=\"https://numerique.canada.ca/blogue/\">blogue du Service numérique canadien (SNC)</a>."
+feed:
+  en: ATOM RSS feed
+  fr: Fil RSS
+feedurl:
+  en: feed.xml
+  fr: flux.xml
+followus:
+  en: "Follow:"
+  fr: "Suivez&nbsp;:"
+newest:
+  en: Newest articles
+  fr: Nouveaux articles
+signup:
+  en: Sign up for our mailing list
+  fr: Abonnement par courriel
+searchblog:
+  en: Search all blog posts
+  fr: Recherche dans tous les billets de blogue
+signupurl:
+  en: signup.html
+  fr: inscrire.html
+twitterhandle:
+  en: digitalcdn?lang=en
+  fr: CDNnumerique?lang=fr

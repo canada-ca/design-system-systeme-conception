@@ -1,0 +1,28 @@
+{%- assign file = site.static_files | find_exp: "item", "item.path contains include.file" -%}
+{%- assign image_path = include.file -%}
+{%- unless image_path contains '/images/' -%}
+  {%- assign image_path = '/' | append: site.section | append: '/images/' | append: include.file -%}
+{%- endunless -%}
+<figure class="gc-complex-img">
+{%- assign has_caption = include.caption and include.caption != blank -%}
+{%- assign has_details = include.summary and include.summary != blank and include.content and include.content != blank -%}
+
+{%- if has_caption -%}
+	<figcaption class="small well mrgn-tp-0 mrgn-bttm-lg">
+	{{ include.caption }}
+	</figcaption>
+{%- endif -%}
+
+<img
+	alt="{{ include.alt | default: '' }}"
+	src="{{ file.path | default: image_path | relative_url }}"
+	class="img-responsive"
+>
+
+{%- if has_details -%}
+	<details class="mrgn-tp-md">
+	<summary>{{ include.summary }}</summary>
+	{{ include.content }}
+	</details>
+{%- endif -%}
+</figure>

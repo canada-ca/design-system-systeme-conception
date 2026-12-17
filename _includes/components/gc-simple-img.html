@@ -1,0 +1,10 @@
+{%- assign file = site.static_files | find_exp: "item", "item.path contains include.file" -%}
+{%- assign image_path = include.file -%}
+{%- unless image_path contains '/images/' -%}
+  {%- assign image_path = '/' | append: site.section | append: '/images/' | append: include.file -%}
+{%- endunless -%}
+<div class="panel panel-default">
+	<figure class="panel-body">
+		<img class="img-responsive center-block" alt="{{ include.alt }}" title="{{ include.alt }}" src="{{ file.path | default: image_path | relative_url }}">
+	</figure>
+</div>

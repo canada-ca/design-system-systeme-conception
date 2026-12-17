@@ -2,6 +2,14 @@
 
 This bilingual Jekyll site is the starting point for a single source of truth for three Canada.ca design system repositories. English pages live in `en/`. French pages live in `fr/`.
 
+## Blog
+
+English files in `en/blog/` publish at `/blog/`. French files in `fr/blogue/` publish at `/blogue/`.
+Rake assembles each language with the shared templates, data and assets in `_build/`.
+The GCWeb theme is pinned to a commit in `_config.yml`. Update the pin deliberately.
+Both builds reject custom `_plugins/` directories because the remote theme needs safe mode off.
+Images, videos and slide decks arrive in round 2.
+
 ## Branch policy
 
 Open pull requests against `main`. Use `content/` for content changes, `hotfix/` for urgent fixes, and `feat/` for features. Dependabot uses `dependabot/`.
@@ -21,8 +29,8 @@ Set these three GitHub repository variables.
 | Variable | Format | Example |
 | --- | --- | --- |
 | `PREVIEW_HOST_REPO` | `owner/repo:EN_DIR,FR_DIR` | `gc-proto/gc-proto.github.io:design,conception` |
-| `PUBLISH_REPO_EN` | `owner/repo[:subpath]` | `gc-proto/design-live` |
-| `PUBLISH_REPO_FR` | `owner/repo[:subpath]` | `gc-proto/conception-live` |
+| `PUBLISH_REPO_EN` | `owner/repo[:subpath]` | `gc-proto/design-system-production` |
+| `PUBLISH_REPO_FR` | `owner/repo[:subpath]` | `gc-proto/systeme-conception-production` |
 
 The preview host serves its `main` branch from the root of a GitHub Pages site. Set both language directories to distinct paths.
 

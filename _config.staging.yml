@@ -1,3 +1,9 @@
-# The staging task sets the base URL for each language.
 incremental: false
-baseurl: ""
+staging: true
+staging_host: "https://test.canada.ca"
+analytics:
+  provider:
+    adobe:
+      tracking_id: "be5dfd287373/0127575cd23a/launch-913b1beddf7a-staging"
+      service: "ESDC_TEST-TEST_EDSC"
+      gcaaterms: "ESDC-EDSC_CanadacaBlog-BlogueCanadaca"

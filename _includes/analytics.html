@@ -1,0 +1,25 @@
+{% comment %}
+   This file loads the appropriate analytics provider script.
+   The configuration structure in _config.yml is:
+   analytics:
+     provider:
+       adobe: {...}
+       google: {...}
+{% endcomment %}
+
+<!-- Using nested provider configuration -->
+{%- if site.analytics.provider.adobe %}
+	{% include /providers/adobehead.html %}
+{%- endif -%}
+{%- if site.analytics.provider.google %}
+	{% include /providers/google.html %}
+{%- endif -%}
+{%- if site.analytics.provider.google-universal %}
+	{% include /providers/google-universal.html %}
+{%- endif -%}
+{%- if site.analytics.provider.google-gtag %}
+	{% include /providers/google-gtag.html %}
+{%- endif -%}
+{%- if site.analytics.provider.custom %}
+	{% include /providers/custom.html %}
+{%- endif -%}
