@@ -206,6 +206,8 @@ jobs:
           REPOSITORY: "${{ github.repository }}"
           PR_HEAD_SHA: "${{ steps.metadata.outputs.head_sha }}"
           PREVIEW_REPO: ${{ steps.preview_repo.outputs.slug }}
+          EN_DIR: ${{ steps.preview_repo.outputs.en_dir }}
+          FR_DIR: ${{ steps.preview_repo.outputs.fr_dir }}
         run: |
           owner="${PREVIEW_REPO%%/*}"
           repository="${PREVIEW_REPO#*/}"
