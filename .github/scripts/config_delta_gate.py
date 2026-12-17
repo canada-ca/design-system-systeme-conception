@@ -1,9 +1,12 @@
 #!/usr/bin/env python3
-"""Compare built site trees after removing the staging URL prefix."""
+"""Compare built site trees after reversing the configured preview changes."""
 
 import argparse
 import difflib
+import json
 import os
+import re
+from pathlib import Path
 import sys
 
 
@@ -32,8 +35,15 @@ def is_binary(raw):
     return b"\x00" in raw
 
 
-def read_normalized(raw, baseurl):
-    return raw.decode("latin-1").replace(baseurl, "")
+def normalize_preview(raw, baseurl, swaps):
+    text = raw.decode("latin-1")
+    for preview, production in swaps.items():
+        if preview.startswith("https://"):
+            text = re.sub(re.escape(preview) + r"(?![\w.-])", lambda _: production, text)
+        else:
+            text = text.replace("/" + preview + ".min.js", "/" + production + ".min.js")
+    text = text.replace('<meta name="robots" content="noindex, nofollow" />', '')
+    return re.sub(r"""(?<=["'(\s,=])""" + re.escape(baseurl) + "/", "/", text)
 
 
 def short_diff(rel, a_lines, b_lines):
@@ -80,6 +90,8 @@ def main(argv=None):
                 print("  - " + p, file=sys.stderr)
         return 1
 
+    manifest = Path(__file__).resolve().parents[2] / "_build/preview-swaps.json"
+    swaps = json.loads(manifest.read_text())
     failures = 0
     for rel in sorted(staging_paths):
         s_raw = read_bytes(staging[rel])
@@ -92,8 +104,8 @@ def main(argv=None):
                 failures += 1
             continue
 
-        s_norm = read_normalized(s_raw, args.baseurl)
-        p_norm = read_normalized(p_raw, args.baseurl)
+        s_norm = normalize_preview(s_raw, args.baseurl, swaps)
+        p_norm = p_raw.decode("latin-1")
         if s_norm != p_norm:
             print("FAIL: difference outside enumerated config delta: " + rel, file=sys.stderr)
             print(short_diff(rel, s_norm.splitlines(), p_norm.splitlines()), file=sys.stderr)

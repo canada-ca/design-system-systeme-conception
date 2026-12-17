@@ -1,0 +1,44 @@
+---
+layout: default
+---
+
+{%- assign locales = site.data.locales.post -%}
+<div class="blogholder img-responsive">
+	<article class="post" itemscope itemtype="http://schema.org/BlogPosting">
+		<div class="post-content" itemprop="articleBody">
+			{{ content }}
+		</div>
+	</article>
+</div>
+<nav class="mrgn-tp-xl">
+	<h2 class="wb-inv">{{ locales.navigation[ page.language ] }}</h2>
+	<ul class="pager">
+		{% for post in site.posts %}
+			{%- if post.language== page.language -%}
+				{%- if prev -%}
+		<li class="next">
+			<a href="{{ post.url }}">{{ locales.next[ page.language ] }}&nbsp;&raquo;</a>
+		</li>
+				{%- endif -%}
+				{%- assign prev = false -%}
+				{%- if post.id == page.id -%}
+					{%- assign prev = true -%}
+				{%- endif -%}
+			{%- endif -%}
+		{% endfor %}
+		{% for post in site.posts reversed %}
+			{%- if post.language== page.language -%}
+				{%- if next -%}
+		<li class="previous">
+			<a href="{{ post.url }}">&laquo;&nbsp;{{ locales.previous[ page.language ] }}</a>
+		</li>
+					{%- break -%}
+				{%- endif -%}
+				{%- assign next = false -%}
+				{%- if post.id == page.id -%}
+					{%- assign next = true -%}
+				{%- endif -%}
+			{%- endif -%}
+		{%- endfor -%}
+	</ul>
+</nav>

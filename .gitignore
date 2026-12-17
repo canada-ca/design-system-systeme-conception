@@ -5,3 +5,4 @@ vendor/
 .DS_Store
 .jekyll-cache/
 /.github/scripts/__pycache__/
+_build/

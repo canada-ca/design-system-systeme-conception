@@ -1,0 +1,33 @@
+---
+layout: null
+sitemap:
+  exclude: true
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>{{ site.title[ page.language ] | xml_escape }}</title>
+    <description>{{ site.description[ page.language ] | xml_escape }}</description>
+    <link>{{ site.origins[page.language] }}/{{ site.section }}/</link>
+    <atom:link href="{{ page.url | prepend: site.baseurl | prepend: site.url }}" rel="self" type="application/rss+xml"/>
+    <pubDate>{{ site.posts.first.date | date_to_rfc822 }}</pubDate>
+    <lastBuildDate>{{ site.posts.first.date | date_to_rfc822 }}</lastBuildDate>
+    <generator>Jekyll v{{ jekyll.version }}</generator>
+    {%- assign posts=site.posts | where:"language", page.language -%}
+    {%- for post in posts limit:10 -%}
+      <item>
+        <title>{{ post.title | xml_escape }}</title>
+        <description>{{ post.description | xml_escape }}</description>
+        <pubDate>{{ post.date | date_to_rfc822 }}</pubDate>
+        <link>{{ post.url | prepend: site.baseurl | prepend: site.url }}</link>
+        <guid isPermaLink="true">{{ post.url | prepend: site.baseurl | prepend: site.url }}</guid>
+        {%- for tag in post.tags -%}
+        <category>{{ tag | xml_escape }}</category>
+        {%- endfor -%}
+        {%- for cat in post.categories -%}
+        <category>{{ cat | xml_escape }}</category>
+        {%- endfor -%}
+      </item>
+    {%- endfor -%}
+  </channel>
+</rss>

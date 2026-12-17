@@ -1,23 +1,53 @@
 require "jekyll"
-
 require "open3"
+require "fileutils"
+require "json"
 
 LANGUAGES = %w[en fr].freeze
+SETTINGS = YAML.safe_load_file("_config.yml")
 
-def build_language(language, destination, config_files, baseurl: "")
+task :guard_no_custom_plugins do
+  roots = %w[en fr _layouts _includes _data assets]
+  candidates = ["_plugins"] + roots.flat_map { |root| Dir.glob("#{root}/**/_plugins") }
+  abort "Custom _plugins directories are forbidden" if candidates.any? { |path| File.directory?(path) }
+end
+
+def build_language(language, destination, config_files, bases = {})
+  section = SETTINGS.fetch("sections").fetch(language)
+  source = File.expand_path("_build/#{language}")
+  FileUtils.rm_rf(source)
+  FileUtils.mkdir_p(source)
+  FileUtils.cp_r("#{language}/.", source)
+  FileUtils.cp_r(%w[_layouts _includes _data], source)
+  FileUtils.cp_r("assets/.", "#{source}/#{section}")
+
   config = Jekyll.configuration(
-    "source" => File.expand_path(language, __dir__),
-    "destination" => File.expand_path(destination, __dir__),
-    "config" => config_files.map { |file| File.expand_path(file, __dir__) },
-    "safe" => true,
+    "source" => source,
+    "destination" => File.expand_path(destination),
+    "config" => config_files.map { |file| File.expand_path(file) },
+    "safe" => false,
     "lang" => language,
-    "baseurl" => baseurl
+    "other_lang" => (LANGUAGES - [language]).first,
+    "section" => section,
+    "baseurl" => bases.fetch(language, "")
   )
+  config["defaults"] << { "scope" => { "path" => "" }, "values" => { "language" => language } }
+  config["origins"] = config.fetch("hosts").dup
+  if config["staging"]
+    config["origins"] = bases.transform_values { |path| config.fetch("staging_host") + path }
+  end
+  config["url"] = config["staging_host"] || config["hosts"].fetch(language)
+  # GCWeb resolves relative breadcrumb links against the theme website.
+  config["defaults"].each do |rule|
+    Array(rule.dig("values", "breadcrumbs")).each do |crumb|
+      crumb["link"] = config["origins"][language] + crumb["link"] if crumb["link"].start_with?("/")
+    end
+  end
   Jekyll::Site.new(config).process
 end
 
 desc "Build both production language sites"
-task :build do
+task build: :guard_no_custom_plugins do
   ENV["JEKYLL_ENV"] = "production"
   LANGUAGES.each do |language|
     build_language(language, "_site/#{language}", ["_config.yml"])
@@ -25,7 +55,7 @@ task :build do
 end
 
 desc "Build both preview language sites"
-task :staging do
+task staging: :guard_no_custom_plugins do
   abort "Set JEKYLL_ENV to staging." unless ENV["JEKYLL_ENV"] == "staging"
 
   pr_number = ENV.fetch("PR_NUMBER", "")
@@ -38,12 +68,19 @@ task :staging do
   )
   abort "Set PREVIEW_HOST_REPO to a valid preview target." unless status.success?
 
-  LANGUAGES.zip(paths.lines(chomp: true)).each do |language, path|
-    build_language(
-      language,
-      "_staging/#{language}",
-      ["_config.yml", "_config.staging.yml"],
-      baseurl: "/#{path}/pr-preview/pr-#{pr_number}"
-    )
+  bases = LANGUAGES.zip(paths.lines(chomp: true)).to_h.transform_values do |path|
+    "/#{path}/pr-preview/pr-#{pr_number}"
   end
+  LANGUAGES.each do |language|
+    destination = "_staging/#{language}"
+    build_language(language, destination, %w[_config.yml _config.staging.yml], bases)
+    sh "python3", ".github/scripts/staging_asset_rewrite.py", "--root", destination,
+       "--baseurl", bases.fetch(language)
+  end
+  # The gate receives only one baseurl on its command line.
+  preview = YAML.safe_load_file("_config.staging.yml")
+  swaps = bases.to_h { |lang, path| [preview.fetch("staging_host") + path, SETTINGS["hosts"][lang]] }
+  tracking = %w[analytics provider adobe tracking_id]
+  swaps[preview.dig(*tracking)] = SETTINGS.dig(*tracking)
+  File.write("_build/preview-swaps.json", JSON.generate(swaps))
 end

@@ -1,0 +1,69 @@
+abouturl:
+  en: https://www.canada.ca/en/government/about-canada-ca.html
+  fr: https://www.canada.ca/fr/gouvernement/a-propos-canada-ca.html
+abouttitle:
+  en: About Canada.ca
+  fr: À propos de Canada.ca
+connect:
+  en: Connect with the Canada.ca Experience Office at ESDC
+  fr: Communiquez avec le Bureau de l’expérience Canada.ca du EDSC
+navigation:
+  en: Document navigation
+  fr: Navigation dans le document
+email:
+  en: Email
+  fr: Courriel&nbsp;
+twitter:
+  en: Twitter
+  fr: Twitter&nbsp;
+twitterhandle:
+  en: "#CanadaDotCa (English) / #CanadaPointCa (French)"
+  fr: "#Canadapointca (français) / #Canadadotca (anglais)"
+slack:
+  en: Slack
+  fr: Slack&nbsp;
+signup:
+  en: Sign up to the Canada.ca Experience Office mailing list
+  fr: Abonnez-vous à la liste d’envoi du Bureau de l’expérience Canada.ca
+intro:
+  en: Sign up to our mailing list to find out about workshops, events, user research and usability testing activities that you may want to participate in.
+  fr: Abonnez-vous à notre liste d’envoi pour des renseignements au sujet des ateliers, des événements, des activités de recherche sur les utilisateurs et des tests de convivialité auxquels vous pourriez vouloir participer.
+mce-email:
+  en: Email address
+  fr: Votre courriel
+emailtype:
+  en: Preferred newsletter format
+  fr: Format d'infolettre désirée
+emailtype1:
+  en: HTML
+  fr: HTML
+emailtype2:
+  en: plain text
+  fr: texte clair
+emailtype-cmmt:
+  en: (We recommend 'plain text' if your firewall might block HTML emails)
+  fr: (Nous recommandons 'texte clair' si votre pare-feu bloque les courriels HTML)
+subscribe:
+  en: Subscribe
+  fr: Abonnez-vous
+privacy-notice:
+  en: Privacy notice
+  fr: Énoncé de confidentialité
+privacy-notice1:
+  en: Our newsletter feature uses <a href="https://mailchimp.com/">Mailchimp</a>, a third-party application. Sign-up is voluntary and subject to the <a href="https://mailchimp.com/legal/terms/">Terms of Use</a> for the Mailchimp platform.  When you sign up, your email address and language preference (English or French) is collected. No other personal information is collected.
+  fr: Notre fonction Bulletin de nouvelles fait appel &agrave; <a href="https://mailchimp.com/">Mailchimp</a>, une application tierce. L'adh&eacute;sion est libre et est assujettie aux <a href="https://mailchimp.com/legal/terms/">Conditions d'utilisation</a> associ&eacute;es &agrave; la plateforme Mailchimp. Au moment de l'adh&eacute;sion, le syst&egrave;me enregistre votre adresse &eacute;lectronique et votre langue de pr&eacute;f&eacute;rence (anglais ou fran&ccedil;ais). Aucun autre renseignement personnel n'est recueilli.
+privacy-notice2:
+  en: The collection and use of your personal information is authorized by the <em>Financial Administration Act</em>. Collection and use of your personal information for this site is in accordance with the federal <em>Privacy Act</em>. Your personal information may be used to respond to your inquiries, if applicable, and to help evaluate the effectiveness of Treasury Board of Canada Secretariat (TBS) programs in responding to client needs. In exceptional circumstances (e.g., individuals who make inappropriate remarks or threats), personal information may be disclosed without your consent pursuant to subsection 8(2) of the <em>Privacy Act</em>.
+  fr: La collecte et l'utilisation de vos renseignements personnels sont autoris&eacute;es par la <em>Loi sur la gestion des finances publiques</em>. La collecte et l'utilisation de vos renseignements personnels aux fins du pr&eacute;sent site sont conformes &agrave; la <em>Loi f&eacute;d&eacute;rale sur la protection des renseignements personnels</em>. Vos renseignements personnels peuvent servir &agrave; r&eacute;pondre &agrave; vos demandes de renseignements, au besoin, et &agrave; &eacute;valuer l'efficacit&eacute; avec laquelle les programmes du Secr&eacute;tariat du Conseil du Tr&eacute;sor (SCT) r&eacute;pondent aux besoins des clients. Dans des cas exceptionnels (p. ex., le cas de quelqu'un qui fait des remarques inappropri&eacute;es ou des menaces), les renseignements personnels peuvent &ecirc;tre divulgu&eacute;s sans votre consentement conform&eacute;ment au paragraphe 8(2) de la <em>Loi sur la protection des renseignements personnels</em>.
+privacy-notice3:
+  en: Any personal information that may be collected is described in the Standard Personal Information Bank entitled <a href="http://www.infosource.gc.ca/emp/emp03-eng.asp#psu938">Outreach Activities, PSU 938</a>, which can be found in the TBS webpage <a href="https://www.canada.ca/en/treasury-board-secretariat/services/access-information-privacy/access-information/information-about-programs-information-holdings.html">Information about programs and information holdings</a>.
+  fr: Tout renseignement personnel qui pourra &ecirc;tre recueilli est d&eacute;crit dans le Fichier de renseignement personnel ordinaire intitul&eacute; <a href="http://www.infosource.gc.ca/emp/emp03-fra.asp#psu938">Activit&eacute;s de sensibilisation, POU 938</a> qui figure sur la page Web du SCT intitul&eacute;e <a href="https://www.canada.ca/fr/secretariat-conseil-tresor/services/acces-information-protection-reseignements-personnels/acces-information/renseignements-programmes-fonds-renseignements/fichiers-renseignements-personnels-ordinaires.html"><em>Renseignements sur les programmes et les fonds de renseignements</em></a>.
+privacy-notice4:
+  en: Any questions, comments, concerns or complaints you may have regarding this Statement, your privacy rights and the Privacy Act may be directed to the TBS Access to Information and Privacy Coordinator by email at <a href="mailto:ATIP.AIPRP@TBS-SCT.gc.ca">ATIP.AIPRP@tbs-sct.gc.ca</a> or by telephone at 1-866-312-1511. You may also wish to contact the Office of the Privacy Commissioner of Canada by email at <a href="mailto:info@priv.gc.ca">info@priv.gc.ca</a> or by telephone at 1-800-282-1376. You have the right to complain to the Office of the Privacy Commissioner of Canada about the handling of your personal information by TBS.
+  fr: Pour transmettre vos questions, commentaires ou pr&eacute;occupations concernant le pr&eacute;sent avis, vos droits en mati&egrave;re de protection des renseignements personnels ou la <em>Loi sur la protection des renseignements personnels</em>, communiquez avec le coordonnateur de l&rsquo;acc&egrave;s &agrave; l&rsquo;information et de la protection des renseignements personnels du SCT, &agrave; <a href="mailto:atip.aiprp@tbs-sct.gc.ca">atip.aiprp@tbs-sct.gc.ca</a>, ou en composant le 1-866-312-1511. Vous pouvez aussi communiquer avec le Commissariat &agrave; la protection de la vie priv&eacute;e du Canada par courriel, &agrave; <a href="mailto:info@priv.gc.ca">info@priv.gc.ca</a>, ou par t&eacute;l&eacute;phone, au 1-800-282-1376. Vous avez &eacute;galement la possibilit&eacute; de d&eacute;poser une plainte aupr&egrave;s du Commissariat &agrave; la protection de la vie priv&eacute;e du Canada quant &agrave; la fa&ccedil;on dont le SCT traite vos renseignements personnels.
+next:
+  en: Next blog post
+  fr: Billet suivant
+previous:
+  en: Previous blog post
+  fr: Billet précédent
