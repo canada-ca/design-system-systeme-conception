@@ -68,7 +68,7 @@ library:
     <p>Only include a supertask button if there’s a specific task that has at least 1/3 of the clickthrough rate from the page.</p>
     <p>Find out how to use a supertask button:</p>
     <ul>
-        <li><a href="https://design.canada.ca/common-design-patterns/buttons.html">Buttons - Canada.ca design pattern</a></li>
+        <li><a href="{{ '/common-design-patterns/buttons.html' | absolute_url }}">Buttons - Canada.ca design pattern</a></li>
     </ul>
     <h3>Design specifications</h3>
     <ul>
@@ -76,7 +76,7 @@ library:
             Title and short description
             <ul>
                 <li>The title is an H1 and the short description uses body text</li>
-                <li>Use <a href="https://design.canada.ca/styles/typography.html">standard typography styles</a></li>
+                <li>Use <a href="{{ '/styles/typography.html' | absolute_url }}">standard typography styles</a></li>
             </ul>
         </li>
         <li>
@@ -103,7 +103,7 @@ library:
         <li>
             Supertask button
             <ul>
-                <li><a href="https://design.canada.ca/common-design-patterns/buttons.html#action">See details for the supertask button</a></li>
+                <li><a href="{{ '/common-design-patterns/buttons.html#action' | absolute_url }}">See details for the supertask button</a></li>
             </ul>
         </li>
     </ul>
@@ -196,8 +196,8 @@ library:
     <h3>Policy rationale</h3>
     <p>The introduction block pattern is required in the following mandatory templates:</p>
     <ul>
-        <li><a href="https://design.canada.ca/mandatory-templates/institutional-profile-pages.html">Institutional landing page</a></li>
-        <li><a href="https://design.canada.ca/mandatory-templates/topic.html">Topic page template</a></li>
+        <li><a href="{{ '/mandatory-templates/institutional-profile-pages.html' | absolute_url }}">Institutional landing page</a></li>
+        <li><a href="{{ '/mandatory-templates/topic.html' | absolute_url }}">Topic page template</a></li>
     </ul>
 </section>
 <section>

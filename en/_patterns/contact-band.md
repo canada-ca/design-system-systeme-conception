@@ -48,8 +48,8 @@ library:
         <li>
             Text uses standard Canada.ca styles:
             <ul>
-                <li><a href="https://design.canada.ca/styles/typography.html">Typography</a></li>
-                <li><a href="https://design.canada.ca/styles/colours.html">Colours</a></li>
+                <li><a href="{{ '/styles/typography.html' | absolute_url }}">Typography</a></li>
+                <li><a href="{{ '/styles/colours.html' | absolute_url }}">Colours</a></li>
                 <li>Heading is coded as an H2 but styled as an H3</li>
                 <li>Make the links bold and arrange them in a horizontal no-bullet list</li>
             </ul>
@@ -169,7 +169,7 @@ library:
     <h3>Policy rationale</h3>
     <p>The Contact us band is required in the following mandatory templates:</p>
     <ul>
-        <li><a href="https://design.canada.ca/mandatory-templates/institutional-profile-pages.html">Institutional landing page</a></li>
+        <li><a href="{{ '/mandatory-templates/institutional-profile-pages.html' | absolute_url }}">Institutional landing page</a></li>
     </ul>
 </section>
 <section>

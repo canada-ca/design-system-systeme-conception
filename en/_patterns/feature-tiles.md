@@ -67,8 +67,8 @@ library:
         <li>
             Text uses standard Canada.ca styles:
             <ul>
-                <li><a href="https://design.canada.ca/styles/typography.html">Typography</a></li>
-                <li><a href="https://design.canada.ca/styles/colours.html">Colours</a></li>
+                <li><a href="{{ '/styles/typography.html' | absolute_url }}">Typography</a></li>
+                <li><a href="{{ '/styles/colours.html' | absolute_url }}">Colours</a></li>
                 <li>Code the heading as an H2 but style it as an H3</li>
                 <li>Code the linked title as an H5</li>
             </ul>
@@ -234,9 +234,9 @@ library:
     <h3>Policy rationale</h3>
     <p>This is an optional pattern for the following mandatory templates:</p>
     <ul>
-        <li><a href="https://design.canada.ca/mandatory-templates/institutional-profile-pages.html">Institutional landing page</a></li>
-        <li><a href="https://design.canada.ca/mandatory-templates/topic.html">Topic page</a></li>
-        <li><a href="https://design.canada.ca/mandatory-templates/ministerial-profile-pages">Ministerial pages</a></li>
+        <li><a href="{{ '/mandatory-templates/institutional-profile-pages.html' | absolute_url }}">Institutional landing page</a></li>
+        <li><a href="{{ '/mandatory-templates/topic.html' | absolute_url }}">Topic page</a></li>
+        <li><a href="{{ '/mandatory-templates/ministerial-profile-pages' | absolute_url }}">Ministerial pages</a></li>
     </ul>
 </section>
 <section>

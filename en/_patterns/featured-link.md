@@ -136,8 +136,8 @@ library:
     <h3>Policy rationale</h3>
     <p>It’s an optional pattern for the following mandatory templates:</p>
     <ul>
-        <li><a href="https://design.canada.ca/mandatory-templates/institutional-profile-pages.html">Institutional landing page</a></li>
-        <li><a href="https://design.canada.ca/mandatory-templates/home-page.html">Canada.ca home page</a></li>
+        <li><a href="{{ '/mandatory-templates/institutional-profile-pages.html' | absolute_url }}">Institutional landing page</a></li>
+        <li><a href="{{ '/mandatory-templates/home-page.html' | absolute_url }}">Canada.ca home page</a></li>
     </ul>
 </section>
 <section>

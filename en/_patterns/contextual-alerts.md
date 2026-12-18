@@ -120,7 +120,7 @@ library:
     to create labels, use this component instead:
     <ul>
      <li>
-      <a href="https://design.canada.ca/common-design-patterns/labels.html">
+      <a href="{{ '/common-design-patterns/labels.html' | absolute_url }}">
        label pattern
       </a>
      </li>
@@ -364,7 +364,7 @@ library:
    </a>
   </li>
   <li>
-   <a href="{{ site.url }}/research-summaries/travel-advice-research-summary.html">
+   <a href="{{ '/research-summaries/travel-advice-research-summary.html' | absolute_url }}">
     Research summary: Travel advice and advisories
    </a>
   </li>

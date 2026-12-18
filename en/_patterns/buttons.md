@@ -67,8 +67,8 @@ library:
       <li> start a wizard </li>
       <li> find a clinic </li>
     </ul>
-    <p> You can also use it on the <a href="https://design.canada.ca/mandatory-templates/institutional-profile-pages.html"> Institutional landing page </a> , when there is evidence that a particular top task (a supertask) is clearly the most important. </p>
-    <p> <strong> What to avoid: </strong> Don’t use a supertask button to promote something that is not the primary task people are looking for on that page. For promotions, use <a href="https://design.canada.ca/common-design-patterns/feature-tiles.html"> Context-specific features </a> or <a href="https://design.canada.ca/common-design-patterns/feature-banner.html"> Promotional feature banner </a> . </p>
+    <p> You can also use it on the <a href="{{ '/mandatory-templates/institutional-profile-pages.html' | absolute_url }}"> Institutional landing page </a> , when there is evidence that a particular top task (a supertask) is clearly the most important. </p>
+    <p> <strong> What to avoid: </strong> Don’t use a supertask button to promote something that is not the primary task people are looking for on that page. For promotions, use <a href="{{ '/common-design-patterns/feature-tiles.html' | absolute_url }}"> Context-specific features </a> or <a href="{{ '/common-design-patterns/feature-banner.html' | absolute_url }}"> Promotional feature banner </a> . </p>
     <p> Don't use supertask buttons more than once on a page. </p>
     <div class="pattern-demo mrgn-bttm-md">
       <button class="btn btn-call-to-action"> Calculate how much you can get </button>

@@ -38,7 +38,7 @@ library:
  <ul>
 	<li>Use to present data visually</li>
 	<li>Use to organize related information, such as contact numbers and details</li>
-	<li><a href="https://design.canada.ca/style-guide/#wp5-3">Use tables to organize data</a> <cite>(Canada.ca Content Style Guide)</cite></li>
+	<li><a href="{{ '/style-guide/#wp5-3' | absolute_url }}">Use tables to organize data</a> <cite>(Canada.ca Content Style Guide)</cite></li>
  </ul>
 </section>
 
@@ -47,8 +47,8 @@ library:
  <ul>
 	<li>Do not use data tables to force layout for text</li>
 	<li>Never include a data table as an image</li>
-	<li><a href="https://design.canada.ca/style-guide/#wp5-3-3">Limit the use of texture and colour</a> <cite>(Canada.ca Content Style Guide)</cite></li>
-	<li><a href="https://design.canada.ca/style-guide/#wp5-3-4">Avoid having blank cells</a> <cite>(Canada.ca Content Style Guide)</cite></li>
+	<li><a href="{{ '/style-guide/#wp5-3-3' | absolute_url }}">Limit the use of texture and colour</a> <cite>(Canada.ca Content Style Guide)</cite></li>
+	<li><a href="{{ '/style-guide/#wp5-3-4' | absolute_url }}">Avoid having blank cells</a> <cite>(Canada.ca Content Style Guide)</cite></li>
  </ul>
 </section>
 
@@ -207,10 +207,10 @@ library:
 	<p>We tested the use of responsive tables successfully during optimization projects with Health Canada for recalls and safety, with <abbr title="Canada Revenue Agency">CRA</abbr>for organizing contact information, and across various COVID-19 content. Responsive tables are easier for users on small screens to use without having to scroll sideways to see all the content.</p>
 	<ul>
 	 <li>
-		<a href="{{ site.url }}/research-summaries/cra-contact-us-research-summary">Research summary: Contact the CRA</a>
+		<a href="{{ '/research-summaries/cra-contact-us-research-summary' | absolute_url }}">Research summary: Contact the CRA</a>
 	 </li>
 	 <li>
-		<a href="{{ site.url }}/research-summaries/recalls-research-summary">Project summary: Recalls and safety alerts</a>
+		<a href="{{ '/research-summaries/recalls-research-summary' | absolute_url }}">Project summary: Recalls and safety alerts</a>
 	 </li>
 	</ul>
  </section>

@@ -178,7 +178,7 @@ title: Global header design pattern
   <tbody>
    <tr>
     <td>
-     <a href="https://design.canada.ca/common-design-patterns/signature.html">
+     <a href="{{ '/common-design-patterns/signature.html' | absolute_url }}">
       Government of Canada signature (linked to Canada.ca home)
      </a>
     </td>
@@ -194,7 +194,7 @@ title: Global header design pattern
    </tr>
    <tr>
     <td>
-     <a href="https://design.canada.ca/common-design-patterns/language-toggle.html">
+     <a href="{{ '/common-design-patterns/language-toggle.html' | absolute_url }}">
       Language toggle
      </a>
     </td>
@@ -218,7 +218,7 @@ title: Global header design pattern
    </tr>
    <tr>
     <td>
-     <a href="https://design.canada.ca/common-design-patterns/search-box.html">
+     <a href="{{ '/common-design-patterns/search-box.html' | absolute_url }}">
       Site search box
      </a>
     </td>
@@ -234,7 +234,7 @@ title: Global header design pattern
    </tr>
    <tr>
     <td>
-     <a href="https://design.canada.ca/common-design-patterns/site-menu.html">
+     <a href="{{ '/common-design-patterns/site-menu.html' | absolute_url }}">
       Theme and topic menu
      </a>
     </td>
@@ -250,7 +250,7 @@ title: Global header design pattern
    </tr>
    <tr>
     <td>
-     <a href="https://design.canada.ca/common-design-patterns/breadcrumb-trail.html">
+     <a href="{{ '/common-design-patterns/breadcrumb-trail.html' | absolute_url }}">
       Breadcrumb trail
      </a>
     </td>

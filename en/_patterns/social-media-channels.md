@@ -81,9 +81,9 @@ You can add a link with the label “More ways to connect” if you want to link
   * Header: Lato, H2, 27px (H2 styled as H4 size)
   * Button is styled as a primary button.
 * Links:
-  * Font: Noto Sans, 17px, [standard link colours](https://design.canada.ca/styles/colours.html)
+  * Font: Noto Sans, 17px, [standard link colours]({{ '/styles/colours.html' | absolute_url }})
 * “More ways to connect” link:
-  * Font: Noto Sans, 17px, [standard link colours](https://design.canada.ca/styles/colours.html)
+  * Font: Noto Sans, 17px, [standard link colours]({{ '/styles/colours.html' | absolute_url }})
   * Aligned to the left
   * Positioned under the list of icons
 
@@ -301,9 +301,9 @@ The content within the social media channels section must follow the [Directive 
 
 This is an optional pattern for the following mandatory templates:
 
-* [Institutional landing page](https://design.canada.ca/mandatory-templates/institutional-profile-pages.html)
-* [Topic page template](https://design.canada.ca/mandatory-templates/topic.html)
-* [Ministerial pages](https://design.canada.ca/mandatory-templates/ministerial-profile-pages.html)
+* [Institutional landing page]({{ '/mandatory-templates/institutional-profile-pages.html' | absolute_url }})
+* [Topic page template]({{ '/mandatory-templates/topic.html' | absolute_url }})
+* [Ministerial pages]({{ '/mandatory-templates/ministerial-profile-pages.html' | absolute_url }})
 
 ## Latest changes
 

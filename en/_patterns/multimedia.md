@@ -28,7 +28,7 @@ library:
     </li>
     <li>
      Refer to the
-     <a href="https://design.canada.ca/style-guide/#wp6-4">
+     <a href="{{ '/style-guide/#wp6-4' | absolute_url }}">
       Canada.ca Content Style Guide for details on when to use video or audio multimedia content
      </a>
     </li>

@@ -184,7 +184,7 @@ library:
   <h3>Policy rationale</h3>
   <p>As part of the global header, the language toggle is a mandatory element under the <cite>Canada.ca Specifications.</cite></p>
   <ul>
-    <li><a href="https://design.canada.ca/specifications/mandatory-elements.html">Mandatory elements of the design system</a></li>
+    <li><a href="{{ '/specifications/mandatory-elements.html' | absolute_url }}">Mandatory elements of the design system</a></li>
   </ul>
   <p>All Government of Canada communications must be available in both official languages.</p>
   <ul>

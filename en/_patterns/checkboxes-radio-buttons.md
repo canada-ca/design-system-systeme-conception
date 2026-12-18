@@ -951,7 +951,7 @@ library:
     (blog post)
    </li>
    <li>
-    <a href="{{ site.url }}/research-summaries/cra-contact-us-research-summary.html">
+    <a href="{{ '/research-summaries/cra-contact-us-research-summary.html' | absolute_url }}">
      Research summary: Contact the CRA
     </a>
    </li>

@@ -28,8 +28,8 @@ library:
 <p>Use this pattern on landing pages where people are trying to find where to start their task, such as a topic page or an institutional landing page.</p>
 <p>The most requested pattern is required in the following mandatory templates:</p>
 <ul>
-    <li><a href="https://design.canada.ca/mandatory-templates/institutional-profile-pages.html">Institutional landing page</a></li>
-    <li><a href="https://design.canada.ca/mandatory-templates/theme.html">Theme page template</a></li>
+    <li><a href="{{ '/mandatory-templates/institutional-profile-pages.html' | absolute_url }}">Institutional landing page</a></li>
+    <li><a href="{{ '/mandatory-templates/theme.html' | absolute_url }}">Theme page template</a></li>
 </ul>
 <h2 id="avoid">What to avoid</h2>
 <p>Don’t use this pattern when you want people to stay on the page and do their task.</p>

@@ -236,7 +236,7 @@ library:
   <br>Explains the decision to use “Canada.ca” as the label for the first link in the breadcrumb
 </li>
 <li>
-  <a href="{{ site.url }}/research-summaries/wayfinding-on-canada-ca.html">Wayfinding on Canada.ca research summary</a>
+  <a href="{{ '/research-summaries/wayfinding-on-canada-ca.html' | absolute_url }}">Wayfinding on Canada.ca research summary</a>
   <br>Research showing that people navigating on the site use breadcrumb links nearly twice as often as they use the Theme and topic menu</li>
 </ul>
 
@@ -244,7 +244,7 @@ library:
 <p>The spacing specifications for the breadcrumb links are designed so that touch targets meet WCAG AAA requirements.</p>
 <p>As part of the global header, the breadcrumb is a mandatory element under the <cite>Canada.ca Specifications.</cite></p>
 <ul>
-  <li><a href="https://design.canada.ca/specifications/mandatory-elements.html">Mandatory elements of the design system</a></li>
+  <li><a href="{{ '/specifications/mandatory-elements.html' | absolute_url }}">Mandatory elements of the design system</a></li>
 </ul>
 
 <h2 id="changes">Latest changes</h2>

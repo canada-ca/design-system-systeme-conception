@@ -47,7 +47,7 @@ library:
 
   <h3>Using expand all/collapse all buttons</h3>
   <figure>
-    <img src="{{ site.url }}/images/common-design-patterns/collapsible-content-expand-collapse-all.png" alt="Long description below the image">
+    <img src="{{ '/images/common-design-patterns/collapsible-content-expand-collapse-all.png' | absolute_url }}" alt="Long description below the image">
     <details>
       <summary>Long description</summary>
       <p>Two grey buttons positioned side-by-side. Both have grey backgrounds. The button on the left has the text: Expand all. The button on the right has the text: Collapse all.</p>
@@ -69,8 +69,8 @@ library:
   <p>Don't use this pattern if:</p>
   <ul>
     <li>the majority of people need the content to accomplish the main task (unless the answers are mutually exclusive)</li>
-    <li>people need to answer several questions to get the answer that applies to them (use <a href="https://design.canada.ca/common-design-patterns/interactive-questions.html">interactive questions</a> instead)</li>
-    <li>one of the mutually exclusive answers has multiple sub-tasks or more than one page of supporting content (use <a href="https://design.canada.ca/common-design-patterns/interactive-questions.html">interactive questions</a> instead)</li>
+    <li>people need to answer several questions to get the answer that applies to them (use <a href="{{ '/common-design-patterns/interactive-questions.html' | absolute_url }}">interactive questions</a> instead)</li>
+    <li>one of the mutually exclusive answers has multiple sub-tasks or more than one page of supporting content (use <a href="{{ '/common-design-patterns/interactive-questions.html' | absolute_url }}">interactive questions</a> instead)</li>
   </ul>
 </section>
 
@@ -296,7 +296,7 @@ library:
   <p>We successfully tested the use of the expand/collapse pattern to encourage people to choose between mutually exclusive options during two optimization projects with the Canada Revenue Agency.</p>
   <ul>
     <li><a href="https://blog.canada.ca/2020/09/18/expand-collapse.html">Using expand/collapse for making choices</a> (blog post)</li>
-    <li><a href="{{ site.url }}/research-summaries/cra-contact-us-research-summary.html">Research summary: Contact the CRA</a></li>
+    <li><a href="{{ '/research-summaries/cra-contact-us-research-summary.html' | absolute_url }}">Research summary: Contact the CRA</a></li>
   </ul>
 </section>
 

@@ -49,8 +49,8 @@ library:
         <li>
             Text uses standard Canada.ca styles:
             <ul>
-                <li><a href="https://design.canada.ca/styles/typography.html">Typography</a></li>
-                <li><a href="https://design.canada.ca/styles/colours.html">Colours</a></li>
+                <li><a href="{{ '/styles/typography.html' | absolute_url }}">Typography</a></li>
+                <li><a href="{{ '/styles/colours.html' | absolute_url }}">Colours</a></li>
                 <li>Heading is coded as an H2 but styled as an H3</li>
             </ul>
         </li>
@@ -123,8 +123,8 @@ library:
     <h2 id="research">Research and rationale</h2>
     <p>The latest news pattern is an optional pattern for the following mandatory templates:</p>
     <ul>
-        <li><a href="https://design.canada.ca/mandatory-templates/institutional-profile-pages.html">Institutional landing page</a></li>
-        <li><a href="https://design.canada.ca/mandatory-templates/ministerial-profile-pages.html">Ministerial pages</a></li>
+        <li><a href="{{ '/mandatory-templates/institutional-profile-pages.html' | absolute_url }}">Institutional landing page</a></li>
+        <li><a href="{{ '/mandatory-templates/ministerial-profile-pages.html' | absolute_url }}">Ministerial pages</a></li>
     </ul>
 </section>
 <section>

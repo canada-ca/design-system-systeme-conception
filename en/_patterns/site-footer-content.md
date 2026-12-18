@@ -28,7 +28,7 @@ title: Content footer
   <p>The content footer displays up to 2 components:</p>
   <ul>
    <li>
-     <a href="https://design.canada.ca/common-design-patterns/page-feedback.html">GC Feedback</a> (optional)
+     <a href="{{ '/common-design-patterns/page-feedback.html' | absolute_url }}">GC Feedback</a> (optional)
    </li>
    <li>
     <a href="date-modified.html"> Date modified</a> (mandatory, but can be a version number when used for an application)

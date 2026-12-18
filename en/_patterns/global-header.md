@@ -392,7 +392,7 @@ library:
 <h4>Wayfinding on Canada.ca project</h4>
 <p>We updated the global header for Canada.ca to align with a new overall navigation strategy that came out of the Wayfinding research project.</p>
 <ul>
-  <li><a href="{{ site.url }}/research-summaries/wayfinding-on-canada-ca">Wayfinding on Canada.ca research summary</a><br>
+  <li><a href="{{ '/research-summaries/wayfinding-on-canada-ca' | absolute_url }}">Wayfinding on Canada.ca research summary</a><br>
     Explains the context of the research and the insights that drove the design updates</li>
   <li><a href="https://blog.canada.ca/2022/12/21/wayfinding-research-project">Wayfinding research project improves our approach to navigation on Canada.ca</a><br>
     Blog post explaining the changes that are being made to the Canada.ca design, and how they are being implemented</li>
@@ -400,7 +400,7 @@ library:
 <h3>Policy rationale</h3>
 <p>This pattern is a mandatory element of the <cite>Canada.ca Specifications.</cite></p>
 <ul>
-  <li><a href="https://design.canada.ca/specifications/mandatory-elements.html">Mandatory elements of the design system</a></li>
+  <li><a href="{{ '/specifications/mandatory-elements.html' | absolute_url }}">Mandatory elements of the design system</a></li>
 </ul>
 <h2 id="changes">Latest changes</h2>
 <dl class="dl-horizontal">

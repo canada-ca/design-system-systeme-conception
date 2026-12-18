@@ -46,7 +46,7 @@ library:
   <p>This pattern is positioned below all content on the page, but above the date modified field.</p>
   <p>Do not place the text block in line with other text blocks or layout elements.</p>
   <p>Left-align the heading and the links.</p>
-  <p>Use standard paragraph, heading and link colours. <a href="https://design.canada.ca/styles/colours.html">Refer to the guidance about use of colour on Canada.ca</a>.</p>
+  <p>Use standard paragraph, heading and link colours. <a href="{{ '/styles/colours.html' | absolute_url }}">Refer to the guidance about use of colour on Canada.ca</a>.</p>
   <p>The heading is an H2 styled at font-size: 87% (or 17px).</p>
   <p>The list items are bolded and sized at font-size: 87% (or 17px).</p>
   <p>The links are to the right of the H2 and are coded in a horizontal list. The first item in the list is unstyled (no bullet).</p>

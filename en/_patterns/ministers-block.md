@@ -49,7 +49,7 @@ library:
   <ul>
     <li>The minister, secretary of State, or institutional head’s honorific (“The Honourable”) and first and last name
       <ul>
-        <li>These link to a ministerial profile page (<a href="https://design.canada.ca/mandatory-templates/ministerial-profile-pages.html">see Ministerial profile pages</a>)</li>
+        <li>These link to a ministerial profile page (<a href="{{ '/mandatory-templates/ministerial-profile-pages.html' | absolute_url }}">see Ministerial profile pages</a>)</li>
       </ul>
     </li>
     <li>The institutional head’s official title</li>
@@ -70,22 +70,22 @@ library:
     <li>Background: white</li>
     <li>Name and title of institutional head (linked)
       <ul>
-        <li>Standard <a href="https://design.canada.ca/styles/colours.html">Canada.ca link colours</a></li>
-        <li>Standard <a href="https://design.canada.ca/styles/typography.html">Canada.ca body font family and size</a></li>
+        <li>Standard <a href="{{ '/styles/colours.html' | absolute_url }}">Canada.ca link colours</a></li>
+        <li>Standard <a href="{{ '/styles/typography.html' | absolute_url }}">Canada.ca body font family and size</a></li>
       </ul>
     </li>
     <li>Title of institutional head
       <ul>
-        <li>Standard <a href="https://design.canada.ca/styles/colours.html">Canada.ca link colours</a></li>
-        <li>Standard <a href="https://design.canada.ca/styles/typography.html">Canada.ca body font family and size</a>. Has a small class which is 87% of the body size.</li>
+        <li>Standard <a href="{{ '/styles/colours.html' | absolute_url }}">Canada.ca link colours</a></li>
+        <li>Standard <a href="{{ '/styles/typography.html' | absolute_url }}">Canada.ca body font family and size</a>. Has a small class which is 87% of the body size.</li>
       </ul>
     </li>
     <li>Optional links
       <ul>
         <li>Text uses standard Canada.ca styles
           <ul>
-            <li><a href="https://design.canada.ca/styles/typography.html">Typography</a></li>
-            <li><a href="https://design.canada.ca/styles/colours.html">Colours</a></li>
+            <li><a href="{{ '/styles/typography.html' | absolute_url }}">Typography</a></li>
+            <li><a href="{{ '/styles/colours.html' | absolute_url }}">Colours</a></li>
           </ul>
         </li>
         <li>Use a list
@@ -209,7 +209,7 @@ library:
   <h3>Policy rationale</h3>
   <p>The Minister or institutional head pattern is required on the following mandatory template:</p>
   <ul>
-    <li><a href="https://design.canada.ca/mandatory-templates/institutional-profile-pages.html">Institutional landing page</a></li>
+    <li><a href="{{ '/mandatory-templates/institutional-profile-pages.html' | absolute_url }}">Institutional landing page</a></li>
   </ul>
 </section>
 <section id="latest">

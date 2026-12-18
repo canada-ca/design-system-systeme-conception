@@ -53,7 +53,7 @@ library:
   <h3>Content specifications</h3>
   <p>Style is very important when implementing the services and information pattern. Please see the Canada.ca Content Style Guide for more information on how to write content for this pattern.</p>
   <ul>
-    <li><a href="https://design.canada.ca/style-guide/">Canada.ca Content Style Guide</a></li>
+    <li><a href="{{ '/style-guide/' | absolute_url }}">Canada.ca Content Style Guide</a></li>
   </ul>
   <p>Each doormat consists of a heading and a description. The heading is a link.</p>
   <p>The optimal limit of doormats on a page is 9.</p>
@@ -103,21 +103,21 @@ library:
     </li>
     <li>Section heading:
       <ul>
-        <li>Colour: <a href="https://design.canada.ca/styles/colours.html">Standard colour</a> for text</li>
+        <li>Colour: <a href="{{ '/styles/colours.html' | absolute_url }}">Standard colour</a> for text</li>
         <li>Font size: 29px (desktop and mobile)</li>
         <li>Font type: Lato Sans</li>
       </ul>
     </li>
     <li>Headings:
       <ul>
-        <li>Colour: <a href="https://design.canada.ca/styles/colours.html">Standard colour</a> for links</li>
+        <li>Colour: <a href="{{ '/styles/colours.html' | absolute_url }}">Standard colour</a> for links</li>
         <li>Font size: 20px (desktop and mobile)</li>
         <li>Font type: Lato Sans</li>
       </ul>
     </li>
     <li>Descriptions:
       <ul>
-        <li>Colour: <a href="https://design.canada.ca/styles/colours.html">Standard colour</a> for text</li>
+        <li>Colour: <a href="{{ '/styles/colours.html' | absolute_url }}">Standard colour</a> for text</li>
         <li>Font size:
           <ul>
             <li>18px (desktop and mobile)</li>
@@ -229,9 +229,9 @@ library:
   <h3>Policy rationale</h3>
   <p>Services and information is a required pattern for the following mandatory templates:</p>
   <ul>
-    <li><a href="https://design.canada.ca/mandatory-templates/institutional-profile-pages.html">Institutional landing page</a></li>
-    <li><a href="https://design.canada.ca/mandatory-templates/theme.html">Theme template</a></li>
-    <li><a href="https://design.canada.ca/mandatory-templates/topic.html">Topic page template</a></li>
+    <li><a href="{{ '/mandatory-templates/institutional-profile-pages.html' | absolute_url }}">Institutional landing page</a></li>
+    <li><a href="{{ '/mandatory-templates/theme.html' | absolute_url }}">Theme template</a></li>
+    <li><a href="{{ '/mandatory-templates/topic.html' | absolute_url }}">Topic page template</a></li>
   </ul>
 </section>
 

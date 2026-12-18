@@ -25,7 +25,7 @@ Images are visual content that complement or enhance text, including photographs
 
 ## When to use {#use}
 
-[Follow the image guidance](https://design.canada.ca/style-guide/#toc10) in the Canada.ca Content Style Guide for information on:
+[Follow the image guidance]({{ '/style-guide/#toc10' | absolute_url }}) in the Canada.ca Content Style Guide for information on:
 
 * the purpose of images online
 * functional vs decorative images

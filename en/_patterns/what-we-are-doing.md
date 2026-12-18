@@ -33,7 +33,7 @@ library:
    <ul>
     <li>
      Use this pattern to provide relevant links to content that falls within the
-     <a href="{{ site.url }}/specifications/information-findability/organizing-content.html#program">
+     <a href="{{ '/specifications/information-findability/organizing-content.html#program' | absolute_url }}">
       program and policy development
      </a>
      user-need category
