@@ -2,9 +2,20 @@ require "jekyll"
 require "open3"
 require "fileutils"
 require "json"
+require "time"
 
 LANGUAGES = %w[en fr].freeze
 SETTINGS = YAML.safe_load_file("_config.yml")
+SITE_TIME = begin
+  commit_date, status = Open3.capture2("git", "log", "-1", "--format=%cI")
+  if status.success? && !commit_date.strip.empty?
+    commit_date.strip
+  elsif ENV["SITE_TIME"] && !ENV["SITE_TIME"].empty?
+    ENV["SITE_TIME"]
+  else
+    Time.now.utc.iso8601
+  end
+end
 
 task :guard_no_custom_plugins do
   roots = %w[en fr _layouts _includes _data assets]
@@ -29,7 +40,8 @@ def build_language(language, destination, config_files, bases = {})
     "lang" => language,
     "other_lang" => (LANGUAGES - [language]).first,
     "section" => section,
-    "baseurl" => bases.fetch(language, "")
+    "baseurl" => bases.fetch(language, ""),
+    "time" => SITE_TIME
   )
   config["defaults"] << { "scope" => { "path" => "" }, "values" => { "language" => language } }
   config["origins"] = config.fetch("hosts").dup

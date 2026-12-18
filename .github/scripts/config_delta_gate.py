@@ -37,7 +37,7 @@ def is_binary(raw):
 
 def normalize_preview(raw, baseurl, swaps):
     text = raw.decode("latin-1")
-    for preview, production in swaps.items():
+    for preview, production in swaps:
         if preview.startswith("https://"):
             text = re.sub(re.escape(preview) + r"(?![\w.-])", lambda _: production, text)
         else:
@@ -91,7 +91,11 @@ def main(argv=None):
         return 1
 
     manifest = Path(__file__).resolve().parents[2] / "_build/preview-swaps.json"
-    swaps = json.loads(manifest.read_text())
+    configured_swaps = json.loads(manifest.read_text())
+    swaps = list(configured_swaps.items())
+    for preview, production_host in configured_swaps.items():
+        if preview.startswith("https://") and preview.endswith(args.baseurl):
+            swaps.append((preview[:-len(args.baseurl)], production_host))
     failures = 0
     for rel in sorted(staging_paths):
         s_raw = read_bytes(staging[rel])
