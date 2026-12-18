@@ -1,0 +1,79 @@
+sources:
+  ai-help-application-guidance:
+    en: AI help application guidance
+    fr: null
+  blog-post:
+    en: Blog post
+    fr: null
+  canada-ca-specifications:
+    en: Canada.ca Specifications
+    fr: null
+  content-style-guide:
+    en: Content Style Guide
+    fr: null
+  designing-content:
+    en: Designing content
+    fr: null
+  information-architecture-and-findability:
+    en: Information architecture and findability
+    fr: null
+  mandatory-elements:
+    en: Mandatory elements
+    fr: null
+  research-summary:
+    en: Research summary
+    fr: null
+  library:
+    en: Template and pattern library
+    fr: null
+categories:
+  pattern:
+    en: Design pattern
+    fr: null
+  style:
+    en: Style
+    fr: null
+  template:
+    en: Template
+    fr: null
+types:
+  destination:
+    en: Destination
+    fr: null
+  government-wide-template:
+    en: Government-wide template
+    fr: null
+  institutional:
+    en: Institutional
+    fr: null
+  interaction:
+    en: Interaction
+    fr: null
+  navigation:
+    en: Navigation
+    fr: null
+  promotion:
+    en: Promotion
+    fr: null
+  site:
+    en: Site
+    fr: null
+  site-wide-pattern:
+    en: Site-wide pattern
+    fr: null
+  theme-template:
+    en: Theme template
+    fr: null
+  visual:
+    en: Visual
+    fr: null
+  layered-theme-template:
+    en: layered theme template
+    fr: null
+mandatory:
+  mandatory:
+    en: Mandatory
+    fr: null
+  'no':
+    en: 'No'
+    fr: null

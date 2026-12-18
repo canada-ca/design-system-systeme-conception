@@ -30,6 +30,11 @@ sections:
   fr: blogue
 markdown: kramdown
 
+collections:
+  patterns:
+    output: true
+    permalink: /common-design-patterns/:path.html
+
 # Files excluded from Jekyll builds
 exclude:
 - .editorconfig
@@ -60,6 +65,13 @@ defaults:
     values:
       layout: default
       pageclass: "cnt-wdth-lmtd"
+  - scope:
+      path: ""
+      type: patterns
+    values:
+      library_source: library
+      library_category: pattern
+      library_default: true
   - scope:
       path: ""
       type: posts

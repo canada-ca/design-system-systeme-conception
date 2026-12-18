@@ -11,10 +11,19 @@
 {%- if page.altLangPage -%}
   {%- assign alt_path = page.altLangPage -%}
   {%- if alt_path contains '://' -%}
-    {%- assign alt_path = alt_path | split: '/' | last | prepend: '/' -%}
+    {%- assign alt_parts = alt_path | split: '/' -%}
+    {%- assign alt_parts_size = alt_parts | size -%}
+    {%- assign alt_path = alt_parts | slice: 3, alt_parts_size | join: '/' | prepend: '/' -%}
   {%- endif -%}
   {%- assign alt_path = alt_path | remove: '.html' | append: '.html' -%}
-  {%- assign alt_href = alt_href | append: site.sections[site.other_lang] | append: alt_path -%}
+  {%- assign section_path = site.sections[site.lang] | prepend: '/' -%}
+  {%- assign section_prefix = section_path | append: '/' -%}
+  {%- assign page_prefix = page.url | slice: 0, section_prefix.size -%}
+  {%- if page.url == section_path or page_prefix == section_prefix -%}
+    {%- assign alt_href = alt_href | append: site.sections[site.other_lang] | append: alt_path -%}
+  {%- else -%}
+    {%- assign alt_href = site.origins[site.other_lang] | append: alt_path -%}
+  {%- endif -%}
 {%- endif -%}
 <link rel="canonical" href="{{ page.url | prepend: url_base }}" />
 <link rel="alternate" href="{{ alt_href }}" hreflang="{{ i18nText-altLang }}" />

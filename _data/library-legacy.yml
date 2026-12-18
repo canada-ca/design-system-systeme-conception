@@ -1,0 +1,1265 @@
+- name: 3 steps to making links more effective
+  url: /blog/2021/07/20/effective-links
+  source: blog-post
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: '3 steps to making links more effective: Remove barriers and make it easier for people to find those paths through careful selection, strategic placement and clear labelling of your links.'
+  when_to_use: When to add links, where to place links and how to write good link text
+- name: 404 error page
+  url: /recommended-templates/404-error-page.html
+  source: library
+  category: template
+  type:
+  - interaction
+  - navigation
+  - site-wide-pattern
+  mandatory: 'no'
+  default: true
+  description: A 404 error is generated when someone tries to access a page that cannot be found.
+  when_to_use: Use this template in instances where a requested page cannot be found.
+- name: A case for descriptive link text
+  url: /blog/2020/05/26/descriptive-link-text.html
+  source: blog-post
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: Clear link text can help thousands more people get to the Canada.ca content they need quickly and easily.
+  when_to_use: Clear link text can help thousands more people get to the Canada.ca content they need quickly and easily.
+- name: Abbreviations and acronyms
+  url: /style-guide/#wp4-4
+  source: content-style-guide
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: Don't use an abbreviation or acronym unless it's better known to the widest audience than its long-form equivalent
+  when_to_use: Don't use an abbreviation or acronym unless it's better known to the widest audience than its long-form equivalent
+- name: Accessibility at [Institution name]
+  url: /recommended-templates/accessibility/accessibility.html
+  source: library
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: Provide feedback to help us create an accessible and barrier-free Canada.
+  when_to_use: Provide feedback to help us create an accessible and barrier-free Canada.
+- name: Accessibility feedback form
+  url: /recommended-templates/accessibility/feedback-form.html
+  source: library
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: Provide feedback on [Institution name]’s accessibility plan, barriers you have experienced, or any matter related to accessibility.
+  when_to_use: Provide feedback on [Institution name]’s accessibility plan, barriers you have experienced, or any matter related to accessibility.
+- name: Accessibility feedback process at [Institution name]
+  url: /recommended-templates/accessibility/feedback-process.html
+  source: library
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: Your feedback will help [Institution name] identify and break down accessibility barriers.
+  when_to_use: Your feedback will help [Institution name] identify and break down accessibility barriers.
+- name: Accessibility plan at [Institution name]
+  url: /recommended-templates/accessibility/plan.html
+  source: library
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: Policies, programs, practices, and services that help our organization contribute to the goal of an accessible and barrier-free Canada
+  when_to_use: Policies, programs, practices, and services that help our organization contribute to the goal of an accessible and barrier-free Canada
+- name: Accessibility progress reports at [Institution name]
+  url: /recommended-templates/accessibility/progress-reports-landing.html
+  source: library
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: Results of our activities to improve how our organization contributes to the goal of an accessible and barrier-free Canada
+  when_to_use: Results of our activities to improve how our organization contributes to the goal of an accessible and barrier-free Canada
+- name: Accessibility reporting template
+  url: /recommended-templates/accessibility.html
+  source: library
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: All Government of Canada entities, including departments and agencies, must provide public-facing information about their accessibility plans, progress reports, and a feedback mechanism.
+  when_to_use: All Government of Canada entities, including departments and agencies, must provide public-facing information about their accessibility plans, progress reports, and a feedback mechanism.
+- name: Act profile page
+  url: /recommended-templates/laws-regulations-pages.html#act-profile
+  source: library
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: Gives a 1 or 2 sentence description of the act, allows people to read the legislation, and relates an act to topics, institutions, ministers and other legislation
+  when_to_use: ''
+- name: Adding content for closed programs or services
+  url: /guidance/closed-programs.html
+  source: designing-content
+  category: null
+  type: []
+  mandatory: null
+  default: true
+  description: How to update content for closed programs or services
+  when_to_use: Follow this guidance to update content when a Government of Canada program or service closes
+- name: Adding structured data on Canada.ca pages
+  url: /guidance/structured-data.html
+  source: designing-content
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: How to add structured data to enhance search results
+  when_to_use: How to add structured data to enhance search results
+- name: Addresses
+  url: /style-guide/#wp4-10
+  source: content-style-guide
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: How to write addresses on Canada.ca
+  when_to_use: How to write addresses on Canada.ca
+- name: 'AI Answers: Enterprise-scale trial for Canada.ca'
+  url: /blog/2025/12/17/ai-answers.html
+  source: blog-post
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: Every day, thousands of people turn to the Government of Canada (GC) seeking help with essential services.
+  when_to_use: ''
+- name: Alert fatigue during COVID-19
+  url: /blog/2020/07/15/alert-fatigue
+  source: blog-post
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: Alerts draw attention to information that is out of the ordinary, but you must carefully manage their life-cycle if you want them to be effective.
+  when_to_use: Alerts draw attention to changes in regular content. Learn how to make sure they have the highest impact.
+- name: Avoid promotional carousels, improve web content
+  url: /blog/2021/10/08/promotional-carousels
+  source: blog-post
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: 'Avoid promotional carousels, improve web content: Carousels used for promotional purposes on Canada.ca aren’t as effective as you might think. Let’s look at why that is and how you can design content that is more successful at reaching your audience.'
+  when_to_use: The pitfalls of using carousels (rotating slides that display multiple items within the same space) and how to design more effective promotions
+- name: Avoiding FAQs, with one exception
+  url: /blog/2020/05/25/avoiding-faqs.html
+  source: blog-post
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: Why FAQs are an ineffective content design choice most of the time, and when they can actually work
+  when_to_use: Why FAQs are an ineffective content design choice most of the time, and when they can actually work
+- name: Business account maintenance
+  url: /research-summaries/business-account-research-summary.html
+  source: research-summary
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: Reduce call volumes by answering common questions in web content. Front load labels by putting keywords first, reorganize content based on where people look for answers, add a simple wizard to help people get a precise answer.
+  when_to_use: ''
+- name: Business start-up activities
+  url: /blog/2018/02/20/starting_a_business.html
+  source: research-summary
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: To improve user experience for multi-step tasks, map out different actions and decisions that a user has to make, make key task links more prominent, reduce links that take people away from their ideal path.
+  when_to_use: ''
+- name: Canada Child Benefit
+  url: /research-summaries/canada-child-benefit.html
+  source: research-summary
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: This research summary explains the context of the research project in which the subway navigation pattern was created and all the considerations that were taken into account.
+  when_to_use: ''
+- name: Canada.ca alerts and service disruptions
+  url: /crisis/alerts.html
+  source: designing-content
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: These recommendations will help bring consistency to each department's communications on service disruptions during a crisis.
+  when_to_use: These recommendations will help bring consistency to each department's communications on service disruptions during a crisis.
+- name: Canada.ca is a trusted source
+  url: /blog/2020/08/10/canadadotca-trusted-source
+  source: blog-post
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: Changing “Home“ to “Canada.ca“ in the Canada.ca breadcrumb to improve trust and awareness
+  when_to_use: Changing “Home“ to “Canada.ca“ in the Canada.ca breadcrumb to improve trust and brand awareness
+- name: Capitalization and punctuation
+  url: /style-guide/#wp4-1
+  source: content-style-guide
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: Use these styles for capitalization and punctuation of content in text, links and applications.
+  when_to_use: Use these styles for capitalization and punctuation of content in text, links and applications.
+- name: Central guidance and AI research for AI help applications
+  url: /guidance/ai/central-guidance-research.html
+  source: ai-help-application-guidance
+  category: null
+  type: []
+  mandatory: null
+  default: true
+  description: As the Government of Canada, we must follow all applicable laws, policies, directives and standards when communicating with the public.
+  when_to_use: As the Government of Canada, we must follow all applicable laws, policies, directives and standards when communicating with the public.
+- name: Choosing the right button for task success
+  url: /blog/2020/12/17/choosing-buttons.html
+  source: blog-post
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: How using the right button style in the right situation can help people succeed better on your web page.
+  when_to_use: How using the right button style in the right situation can help people succeed better on your web page.
+- name: Co-design with approvers at the table
+  url: /blog/2021/05/10/codesign-with-deciders
+  source: blog-post
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: 'Co-design with approvers at the table: Developing trustworthy, up-to-date content on Canada.ca, that is designed with users in mind, requires collaboration and planning. Learn how to navigate approvals and get content live on Canada.ca quickly when people need it most.'
+  when_to_use: How building a co-design culture and working directly with approvers can help you get content live more quickly
+- name: Collect feedback, find issues
+  url: /blog/2020/10/09/collect-feedback.html
+  source: blog-post
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: In May 2020, a few teams collaborated to launch a pilot study of a widget for getting people’s feedback on Canada.ca pages.
+  when_to_use: In May 2020, a few teams collaborated to launch a pilot study of a widget for getting people’s feedback on Canada.ca pages.
+- name: Colours
+  url: /styles/colours.html
+  source: library
+  category: style
+  type:
+  - site-wide-pattern
+  - visual
+  mandatory: mandatory
+  default: true
+  description: Colours for Canada.ca
+  when_to_use: Colours for Canada.ca - <strong>Mandatory style</strong>
+- name: Consultation profile page
+  url: /recommended-templates/consultations-page.html
+  source: library
+  category: template
+  type:
+  - destination
+  mandatory: 'no'
+  default: true
+  description: Describes a consultation or engagement activity
+  when_to_use: Describes a consultation or engagement activity. Provides the status and outcome of the initiative, background material, data and information about planned or completed events.
+- name: Contact the CRA
+  url: /research-summaries/cra-contact-us-research-summary.html
+  source: research-summary
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: Improving contact pages can reduce misdirected calls and mail, and redirect some people to online resources. Help people choose the right option using collapsible content, group details for richer search engine results, use wizards to guide people through options.
+  when_to_use: ''
+- name: Contact us page
+  url: /recommended-templates/contact-us-pages.html
+  source: library
+  category: template
+  type:
+  - institutional
+  mandatory: 'no'
+  default: true
+  description: Provides models for contact options on Canada.ca - use to present contact information for a person, an office, an organization or an emergency
+  when_to_use: Provides models for contact options on Canada.ca. Use to present contact information for a person, an office, an organization or an emergency.
+- name: Content design tips from our Travel advice and advisories and Contact the CRA optimization projects
+  url: /blog/2019/12/20/top-ten-lessons
+  source: blog-post
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: Put answers in web content, lead users to information, help people make choices, build on previous experiments
+  when_to_use: Put answers in web content, lead users to information, help people make choices, build on previous experiments
+- name: Content guidance for AI help applications
+  url: /guidance/ai/content-guidance.html
+  source: ai-help-application-guidance
+  category: null
+  type: []
+  mandatory: null
+  default: true
+  description: Follow this content guidance to create a consistent experience for Canada.ca visitors.
+  when_to_use: Follow this content guidance to create a consistent experience for Canada.ca visitors.
+- name: Content structure
+  url: /style-guide/#toc9
+  source: content-style-guide
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: How to organize the structure and layout of content components to help people find what they need quickly
+  when_to_use: Content Style Guide
+- name: Contractions
+  url: /style-guide/#wp4-5
+  source: content-style-guide
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: Use contractions that people use when they speak.
+  when_to_use: Use contractions that people use when they speak.
+- name: Crisis communications content design checklist
+  url: /crisis/content.html
+  source: designing-content
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: Tips on how design content during a crisis
+  when_to_use: Tips on how design content during a crisis
+- name: Dates
+  url: /style-guide/#wp4-7
+  source: content-style-guide
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: How to write dates on Canada.ca
+  when_to_use: How to write dates on Canada.ca
+- name: 'Dates matter: Trust and older content on Canada.ca'
+  url: /blog/2018/05/30/trust-and-older-content.html
+  source: blog-post
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: In a recent usability study, we saw people disregarding Canada.ca search results that seemed too old. Find out how you can validate your content and show that it's still current.
+  when_to_use: In a recent usability study, we saw people disregarding Canada.ca search results that seemed too old. Find out how you can validate your content and show that it's still current.
+- name: Departments and agencies page
+  url: /mandatory-templates/department-agencies-page.html
+  source: library
+  category: template
+  type:
+  - government-wide-template
+  mandatory: 'no'
+  default: true
+  description: Provides links to all federal government institutions
+  when_to_use: Provides links to all federal government institutions
+- name: Design guidance for AI help applications
+  url: /guidance/ai/design-guidance.html
+  source: ai-help-application-guidance
+  category: null
+  type: []
+  mandatory: null
+  default: true
+  description: Use this guidance to provide a consistent experience with AI help applications across Canada.ca.
+  when_to_use: Use this guidance to provide a consistent experience with AI help applications across Canada.ca.
+- name: Design principles
+  url: /specifications/design-content.html#principles
+  source: canada-ca-specifications
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: Design principles of Canada.ca
+  when_to_use: Design principles of Canada.ca
+- name: Design with humility
+  url: /blog/2021/12/07/design-with-humility
+  source: blog-post
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: 'Design with humility: When you design content for Canada.ca, you design for people. Put people at the centre of your work and take the time to watch how they use your design. Humility is an amazing driving force that will help you build better services.'
+  when_to_use: Put people at the centre of your work, take time to watch how they use your design, be open to new insights, produce products that meet people’s needs.
+- name: Designing AI help applications for Canada.ca
+  url: /blog/2026/02/12/ai-help-design.html
+  source: blog-post
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: Over the past year, we’ve worked closely with 18 government departments to better understand what makes an AI help application reliable, consistent, and useful for people using Canada.ca.
+  when_to_use: ''
+- name: Designing for accessibility during COVID-19
+  url: /blog/2020/06/05/designing-for-accessibility.html
+  source: blog-post
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: Designing digital government services with accessibility in mind is key to ensuring that everyone can get the services they need quickly and easily.
+  when_to_use: Designing digital government services with accessibility in mind is key to ensuring that everyone can get the services they need quickly and easily.
+- name: Disease and immunization information
+  url: /research-summaries/diseases-research-summary.html
+  source: research-summary
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: Design content to help people make informed choices about their health. Provide answers, not information, design for mobile first, reduce layers, and get content out of PDFs and posters.
+  when_to_use: ''
+- name: EI maternity and parental benefits
+  url: /research-summaries/maternity-parental-research-summary.html
+  source: research-summary
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: For complex financial tasks with eligibility requirements, focus on simplifying content. Incorporate the words people are searching for, use headings to improve scannability, use the expand/collapse pattern to reduce complexity, help people do the math.
+  when_to_use: ''
+- name: EI special benefits
+  url: /research-summaries/caregiving-research-summary.html
+  source: research-summary
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: Reduce ineligible applications by helping people understand eligibility rules and how to apply. Offer a simple visual overview of the complete process, use keywords strategically, put important details where people expect them, and simplify language.
+  when_to_use: ''
+- name: Electronic Procurement Solution
+  url: /research-summaries/electronic-procurement-research-summary.html
+  source: research-summary
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: Moving paper-based processes online means rethinking how to present documentation. Effective techniques included customized search and wizards, navigable HTML instead of PDFs, and a summary of essential details for improved scannability.
+  when_to_use: ''
+- name: Faceted finder page
+  url: /recommended-templates/pages-index.html#faceted
+  source: library
+  category: template
+  type:
+  - navigation
+  mandatory: 'no'
+  default: true
+  description: Use to present a list of 100+ related links that can be filtered - shows the number of results using facets
+  when_to_use: Use to present a list of 100+ related links that can be filtered using metadata and may require results to be split across multiple pages. Use when there is a need to allow people to build more complex queries against a large number of results. Shows the number of results using facets.
+- name: Find a job
+  url: /research-summaries/find-job-research-summary.html
+  source: research-summary
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: Making it easier to find government jobs, we learned to eliminate redundant pages, orient content for users and their top tasks, design for answers not information, use searchable job titles, meet user expectations for a single job search platform.
+  when_to_use: ''
+- name: Finder page
+  url: /recommended-templates/pages-index.html#finder
+  source: library
+  category: template
+  type:
+  - navigation
+  mandatory: 'no'
+  default: true
+  description: Use to present a list of 100+ related links that can be filtered
+  when_to_use: Use to present a list of 100+ related links that can be filtered using metadata and may require results to be split across multiple pages. Use when there is a need to allow people to build simpler queries against large amount of results.
+- name: Finding the right method to measure online task success
+  url: /blog/2020/02/05/method-to-measure.html
+  source: blog-post
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: What we learned about exit surveys, usability testing and analytics funnels
+  when_to_use: What we learned about exit surveys, usability testing and analytics funnels
+- name: Government of Canada domains and URLs
+  url: /specifications/mandatory-elements/domains-urls
+  source: mandatory-elements
+  category: pattern
+  type:
+  - site-wide-pattern
+  mandatory: mandatory
+  default: true
+  description: The Canada.ca domain is the primary domain for the Government of Canada's public-facing web presence.
+  when_to_use: The Canada.ca domain is the primary domain for the Government of Canada's public-facing web presence.
+- name: Government-wide audience page
+  url: /mandatory-templates/audience-pages.html
+  source: library
+  category: template
+  type:
+  - theme-template
+  mandatory: null
+  default: true
+  description: We’re decommissioning this pattern. Gives access to information and services relevant to a government-wide audience
+  when_to_use: We’re decommissioning this pattern. Gives access to information and services relevant to a government-wide audience
+- name: GST/HST and payroll
+  url: /research-summaries/taxfiling-research-summary.html
+  source: research-summary
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: When people can find information but don't understand it (high findability, low task success), use techniques to increase understanding. Match user language, use a step-by-step structure, and reduce complexity by breaking long pages into smaller chunks.
+  when_to_use: ''
+- name: Guidance for the design of AI help applications on Canada.ca
+  url: /guidance/ai/index.html
+  source: ai-help-application-guidance
+  category: null
+  type: []
+  mandatory: null
+  default: true
+  description: Central guidance and AI research, design and content guidance, privacy and security, iterative design, reference checklist
+  when_to_use: Central guidance and AI research, design and content guidance, privacy and security, iterative design, reference checklist
+- name: Guidance on legislation profile page
+  url: /recommended-templates/guidance-legislation-pages.html
+  source: library
+  category: template
+  type:
+  - destination
+  mandatory: 'no'
+  default: true
+  description: We’re decommissioning this pattern. Gives access to guidance on legislation, details and related materials
+  when_to_use: We’re decommissioning this pattern. Gives access to guidance on legislation. Gives access to details and related materials.
+- name: Home page
+  url: /mandatory-templates/home-page.html
+  source: library
+  category: template
+  type:
+  - government-wide-template
+  - navigation
+  mandatory: 'no'
+  default: true
+  description: Shows the Government of Canada’s most visited and important products and services
+  when_to_use: Shows the Government of Canada’s most visited and important products and services
+- name: How we identify top tasks for Canada.ca
+  url: /blog/2017/12/11/top-100-for-gc.html
+  source: blog-post
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: How we identiy top tasks to help prioritize work
+  when_to_use: How we identiy top tasks to help prioritize work
+- name: How we're optimizing Canada.ca top tasks
+  url: /blog/2017/12/12/optimization-overview.html
+  source: blog-post
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: Optimization projects are a way to make meaningful improvements for Canadians.
+  when_to_use: Optimization projects are a way to make meaningful improvements for Canadians.
+- name: Images and videos
+  url: /style-guide/#toc10
+  source: content-style-guide
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: How to use images and videos in your content
+  when_to_use: How to use images and videos in your content
+- name: Improving Canada.ca by focusing on COVID-19 top tasks
+  url: /blog/2020/09/24/covid-top-tasks
+  source: blog-post
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: Using data to understand changing navigation needs is key to ensuring the right content is always up front and centre.
+  when_to_use: Using data to understand changing navigation needs and ensure the right content is up front and centre
+- name: Improving titles and metadata for findability
+  url: /specifications/information-findability/metadata.html
+  source: information-architecture-and-findability
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: Use this guidance to write effective titles and metadata.
+  when_to_use: Use this guidance to write effective titles and metadata.
+- name: Increasing transparency on Canada.ca
+  url: /blog/2020/10/28/transparency-template.html
+  source: blog-post
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: We launched a new transparency template in the GC Design System.
+  when_to_use: We launched a new transparency template in the GC Design System.
+- name: Institutional landing page
+  url: /mandatory-templates/institutional-profile-pages.html
+  source: library
+  category: template
+  type:
+  - institutional
+  - navigation
+  mandatory: mandatory
+  default: true
+  description: Use as the landing page for Government of Canada institutions and organizations
+  when_to_use: Home page of each Government of Canada institution - <strong>Mandatory template</strong>
+- name: Institutional service performance reporting page
+  url: /recommended-templates/institutional-service-performance-reporting-pages.html
+  source: library
+  category: template
+  type:
+  - institutional
+  mandatory: 'no'
+  default: true
+  description: Use to present all service standards from an institution, as per the requirements in the Policy on Service
+  when_to_use: Use to present all service standards from an institution, as per the requirements in the Policy on Service
+- name: Institutions subject to the Canada.ca design system
+  url: /specifications/usage-canadaca-design/institutions-list.html
+  source: designing-content
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: List of Government of Canada institutions subject to the Canada.ca design system
+  when_to_use: List of Government of Canada institutions subject to the Canada.ca design system
+- name: Introducing the contextual Sign in button
+  url: /blog/2022/09/23/introducing-contextual-sign-in-button
+  source: blog-post
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: Add a contextual Sign in button to the Canada.ca header on pages where people need to sign in to an account
+  when_to_use: Add a contextual Sign in button to the Canada.ca header on pages where people need to sign in to an account
+- name: Iterative design for AI help applications
+  url: /guidance/ai/iterative-design.html
+  source: ai-help-application-guidance
+  category: null
+  type: []
+  mandatory: null
+  default: true
+  description: Learning and feedback are crucial for successful agile service development. Use this guidance to test and iterate your AI help application.
+  when_to_use: Learning and feedback are crucial for successful agile service development. Use this guidance to test and iterate your AI help application.
+- name: 'Labelling study: which words work best'
+  url: /blog/2020/10/02/labelling-study.html
+  source: blog-post
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: The public depends on us to choose the right words for the category and link labels to ensure that they can find answers quickly and easily on Canada.ca.
+  when_to_use: The public depends on us to choose the right words for the category and link labels to ensure that they can find answers quickly and easily on Canada.ca.
+- name: Layered theme page
+  url: /mandatory-templates/theme.html
+  source: library
+  category: pattern
+  type:
+  - navigation
+  - site-wide-pattern
+  - layered-theme-template
+  mandatory: mandatory
+  default: true
+  description: Guidance on using a layered theme navigation page on Canada.ca. A layered theme navigation page allows people to find services and information from all Government of Canada websites grouped under one of the main themes of Canada.ca.
+  when_to_use: Use for the main themes for Canada.ca, for theme-based navigation.
+- name: Layouts
+  url: /styles/layouts.html
+  source: library
+  category: style
+  type:
+  - site-wide-pattern
+  - visual
+  mandatory: mandatory
+  default: true
+  description: Layouts for Canada.ca
+  when_to_use: Layouts for Canada.ca - <strong>Mandatory style</strong>
+- name: Links
+  url: /style-guide/#toc11
+  source: content-style-guide
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: How to use links on Canada.ca
+  when_to_use: How to use links on Canada.ca
+- name: Lists
+  url: /style-guide/#wp5-2
+  source: content-style-guide
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: How to write lists that help people scan
+  when_to_use: How to write lists that help people scan
+- name: Long index page
+  url: /recommended-templates/pages-index.html#long
+  source: library
+  category: template
+  type:
+  - navigation
+  mandatory: 'no'
+  default: true
+  description: Use to present a list of 50+ related links without descriptions
+  when_to_use: Use to present a list of 50+ related links without descriptions
+- name: Maintaining and improving web content through its life cycle
+  url: /blog/2021/03/25/maintaining-web-content.html
+  source: blog-post
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: Small changes make a big difference to improve Canada.ca. Let’s continue the discussion on data to action. Here are 4 common issues and actions you can take.
+  when_to_use: Small changes make a big difference to improve Canada.ca. Let’s continue the discussion on data to action. Here are 4 common issues and actions you can take.
+- name: Mandatory elements
+  url: /specifications/mandatory-elements.html
+  source: canada-ca-specifications
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: 'What every institution must follow: colours, typography, header and footer, and mandatory templates'
+  when_to_use: 'What every institution must follow: colours, typography, header and footer, and mandatory templates'
+- name: Ministerial profile page
+  url: /mandatory-templates/ministerial-profile-pages.html
+  source: library
+  category: template
+  type:
+  - institutional
+  mandatory: mandatory
+  default: true
+  description: Gives an overview of the biography and links to the minister’s recent activities and announcements, and social media channels
+  when_to_use: Gives an overview of the biography and links to the minister’s recent activities and announcements, and social media channels - <strong>Mandatory template</strong>
+- name: News landing page
+  url: /mandatory-templates/news-pages.html#landing
+  source: library
+  category: template
+  type:
+  - government-wide-template
+  mandatory: 'no'
+  default: true
+  description: Gives access to Government of Canada’s news products
+  when_to_use: Gives access to Government of Canada’s news products
+- name: News product page
+  url: /mandatory-templates/news-pages.html#product
+  source: library
+  category: template
+  type:
+  - institutional
+  mandatory: mandatory
+  default: true
+  description: Allows people to read a news product
+  when_to_use: Allows people to read a news product - <strong>Mandatory template</strong>
+- name: News results page
+  url: /mandatory-templates/news-pages.html#results
+  source: library
+  category: template
+  type:
+  - government-wide-template
+  mandatory: 'no'
+  default: true
+  description: Enables people to efficiently find a specific news product by quickly filtering results based on keywords and pre-set metadata fields
+  when_to_use: Enables people to efficiently find a specific news product by quickly filtering results based on keywords and pre-set metadata fields
+- name: Numbers
+  url: /style-guide/#wp4-6
+  source: content-style-guide
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: How to write numbers on Canada.ca
+  when_to_use: How to write numbers on Canada.ca
+- name: Optimize your content for voice search
+  url: /blog/2020/01/28/voice-search-optimization.html
+  source: blog-post
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: What we learned about improving voice services for Canadians
+  when_to_use: What we learned about improving voice services for Canadians
+- name: Page titles and headings
+  url: /style-guide/#wp5-1
+  source: content-style-guide
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: Write titles and headings that are meaningful and help people scan the page
+  when_to_use: Write titles and headings that are meaningful and help people scan the page
+- name: Partnering and collaborative arrangement profile page
+  url: /recommended-templates/partnering-collaborative-arrangement-profile-pages.html
+  source: library
+  category: template
+  type:
+  - institutional
+  mandatory: 'no'
+  default: true
+  description: We’re decommissioning this template. Gives an overview of the mandate and information and services of partnering or collaborative arrangement agreements
+  when_to_use: We’re decommissioning this template. Gives an overview of the mandate and information and services of partnering or collaborative arrangement agreements
+- name: Phone numbers
+  url: /style-guide/#wp4-9
+  source: content-style-guide
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: How to write phone numbers on Canada.ca
+  when_to_use: How to write phone numbers on Canada.ca
+- name: Plain language
+  url: /style-guide/#toc6
+  source: content-style-guide
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: Use plain language to makes information readable and understandable for everyone.
+  when_to_use: Use plain language to makes information readable and understandable for everyone.
+- name: Prepare for the citizenship test
+  url: /research-summaries/citizenship-test-research-summary.html
+  source: research-summary
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: When turning long documents into web content, present step-by-step processes in a clear sequence, include search and navigation features within the document, eliminate distracting links, and use plain language to make labels clearer.
+  when_to_use: ''
+- name: Privacy and security
+  url: /guidance/ai/privacy-security.html
+  source: ai-help-application-guidance
+  category: null
+  type: []
+  mandatory: null
+  default: true
+  description: Follow this privacy and security guidance to protect users and their personal information when creating AI help applications.
+  when_to_use: Follow this privacy and security guidance to protect users and their personal information when creating AI help applications.
+- name: Program description page
+  url: /recommended-templates/program-description-pages.html
+  source: library
+  category: template
+  type:
+  - institutional
+  mandatory: 'no'
+  default: true
+  description: We’re decommissioning this template. Offers details about a program and gives access to services related to the program - use to give background information about a program
+  when_to_use: We’re decommissioning this template. Offers details about a program. Gives access to services related to the program. Use to give background information about a program. Don’t use to start a task.
+- name: Promotional events page
+  url: /recommended-templates/promotional-events-pages.html
+  source: library
+  category: template
+  type:
+  - promotion
+  mandatory: 'no'
+  default: true
+  description: We’re decommissioning this pattern. Describes an official government event that occurs in a promotional context, gives information such as date, time, location and target audience
+  when_to_use: We’re decommissioning this pattern. Describes an official government event that occurs in a promotional context. Gives information such as date, time, location and target audience.
+- name: Recalls and safety alerts
+  url: /research-summaries/recalls-research-summary.html
+  source: research-summary
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: Optimizing content for mobile can improve findability and overall task success rates. Provide answers, not information, optimize task flow, simplify approach, customize search, and use clear, shortened, scannable content.
+  when_to_use: ''
+- name: Recalls and safety alerts search optimization, Round 2
+  url: /research-summaries/recalls-safety-alerts-research-summary.html
+  source: research-summary
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: 'Experimenting with an open source solution to support effective search. What we learned: understand search use cases, fix the data at the source with the right people, and dedicate resources to performance monitoring and data curation.'
+  when_to_use: ''
+- name: Reference checklist for AI help applications
+  url: /guidance/ai/reference-checklist.html
+  source: ai-help-application-guidance
+  category: null
+  type: []
+  mandatory: null
+  default: true
+  description: Use this checklist as a quick reference for all the things you must consider when creating an AI help application.
+  when_to_use: Use this checklist as a quick reference for all the things you must consider when creating an AI help application.
+- name: Regulation profile page
+  url: /recommended-templates/laws-regulations-pages.html#regulation-profile
+  source: library
+  category: template
+  type:
+  - destination
+  mandatory: 'no'
+  default: true
+  description: Gives a 1 or 2 sentence description of the regulation, allows people to read the regulation, and relates a regulation to topics, institutions, ministers and other legislation.
+  when_to_use: Gives a 1 or 2 sentence description of the regulation, allows people to read the regulation, and relates a regulation to topics, institutions, ministers and other legislation.
+- name: Results from the AI Trust study on Canada.ca
+  url: /blog/2025/02/18/ai-trust-study.html
+  source: blog-post
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: In 2024, DTO undertook an Artificial Intelligence (AI) trust study to gauge the public’s trust of different AI design approaches for Canada.ca.
+  when_to_use: ''
+- name: Search page
+  url: /mandatory-templates/search-page.html
+  source: library
+  category: template
+  type:
+  - government-wide-template
+  mandatory: 'no'
+  default: true
+  description: Provides the template for the search engine on Canada.ca
+  when_to_use: Provides the template for the search engine on Canada.ca
+- name: Service initiation page
+  url: /recommended-templates/service-initiation-pages.html
+  source: library
+  category: template
+  type:
+  - destination
+  - navigation
+  mandatory: 'no'
+  default: true
+  description: Gives people the information they need before starting the task, such as explaining eligibility criteria or steps to follow
+  when_to_use: Gives people the information they need before starting the task, such as explaining eligibility criteria or steps to follow. Gives people easy access to service standards, turnaround times, related services, guides and help.
+- name: Short index page
+  url: /recommended-templates/pages-index.html#short
+  source: library
+  category: template
+  type:
+  - navigation
+  mandatory: 'no'
+  default: true
+  description: Use to present a list of 10 to 50 related links without text descriptions
+  when_to_use: Use to present a list of 10 to 50 related links without text descriptions
+- name: Silver linings from 2020
+  url: /blog/2020/12/18/2020-silver-linings.html
+  source: blog-post
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: It almost feels like an understatement to say that 2020 has been a challenging year filled with a lot of change. Despite the challenges, there have been many silver linings.
+  when_to_use: It almost feels like an understatement to say that 2020 has been a challenging year filled with a lot of change. Despite the challenges, there have been many silver linings.
+- name: Six content design tips from our Student loans and Parental benefits optimization projects
+  url: /blog/2019/08/26/content-design-tips
+  source: blog-post
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: Remove layers, group content by task, use evidence to design language, don’t make people do math, use numbers sparingly, put answers where people look for them
+  when_to_use: Remove layers, group content by task, use evidence to design language, don’t make people do math, use numbers sparingly, put answers where people look for them
+- name: Student loans and grants
+  url: /research-summaries/student-loans-research-summary.html
+  source: research-summary
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: When provinces/territories are the service providers, Canada.ca pages need to redirect people. Reduce program information that doesn't have the answers people are looking for, adjust navigation routes to focus on tasks, use evidence to design language.
+  when_to_use: ''
+- name: Symbols
+  url: /style-guide/#wp4-3
+  source: content-style-guide
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: When to use symbols such as & and % on Canada.ca
+  when_to_use: When to use symbols such as & and % on Canada.ca
+- name: Tables
+  url: /style-guide/#wp5-3
+  source: content-style-guide
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: How to design tables to organize data
+  when_to_use: How to design tables to organize data
+- name: The importance of working with call centres
+  url: /blog/2021/03/01/work-with-call-centres.html
+  source: blog-post
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: Using call center data can help you improve your web content and services with real people in mind.
+  when_to_use: Using call center data can help you improve your web content and services with real people in mind.
+- name: The magic of using interactive questions
+  url: /blog/2021/04/08/using-interactive-questions.html
+  source: blog-post
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: This pattern is used to present people with a sequence of simple questions that leads to the specific answer they need to continue with or complete their task.
+  when_to_use: This pattern is used to present people with a sequence of simple questions that leads to the specific answer they need to continue with or complete their task.
+- name: Theme and audience lead departments
+  url: https://www.canada.ca/en/government/about/design-system/theme-lead-departments.html
+  source: designing-content
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: Departments responsible for the 15 themes and 3 audience pages on Canada.ca
+  when_to_use: Departments responsible for the 15 themes and 3 audience pages on Canada.ca
+- name: Thinking of adding a chatbot?
+  url: /blog/2022/02/07/chatbots
+  source: blog-post
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: Thinking of adding a chatbot? Before deciding to develop a chatbot to improve your service delivery, it’s important to evaluate if this solution is the right fit for the people you serve, and the team you have to build and support it.
+  when_to_use: What to consider when deciding if a chatbot is the best way to help your users find the answers they need
+- name: Times
+  url: /style-guide/#wp4-8
+  source: content-style-guide
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: How to write times on Canada.ca
+  when_to_use: How to write times on Canada.ca
+- name: Top 10 content design lessons the Canada.ca design team learned in 2019
+  url: /blog/2019/12/20/top-ten-lessons
+  source: blog-post
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: Top 10 content design lessons the Canada.ca design team learned in 2019
+  when_to_use: Watch users, work with others, be open to change, guide people, use the right words, test your content, focus on top tasks.
+- name: Topic page
+  url: /mandatory-templates/topic.html
+  source: library
+  category: template
+  type:
+  - theme-template
+  - navigation
+  mandatory: mandatory
+  default: true
+  description: Topic pages provide access to topics and destination pages that support task completion.
+  when_to_use: Allows people to discover services and information related to a specific topic across government - <strong>Mandatory template</strong>
+- name: Topic tree and content types
+  url: https://www.canada.ca/en/government/about/design-system/topic-tree-content-types.html
+  source: designing-content
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: 'Canada.ca taxonomies: theme and topic structure and content types'
+  when_to_use: 'Canada.ca taxonomies: theme and topic structure and content types'
+- name: Transparency and corporate reporting
+  url: /recommended-templates/transparency.html
+  source: library
+  category: template
+  type:
+  - institutional
+  mandatory: 'no'
+  default: true
+  description: A corporate reporting page provides proactive disclosure of information offered by that institution.
+  when_to_use: A corporate reporting page provides proactive disclosure of information offered by that institution.
+- name: Travel advice and advisories
+  url: /research-summaries/travel-advice-research-summary.html
+  source: research-summary
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: Designing content that clearly conveys risk requires a focus on findability. Techniques included using clear headings and link labels for better "scent of information," making content easy to scan, and improving relationships between parent topics and sub-topics.
+  when_to_use: ''
+- name: Travel documents
+  url: /blog/2018/03/29/visit-canada-optimization.html
+  source: research-summary
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: Content about rules can be complex. Focus on guiding people to the answers they need for their situation. Simplify navigation to reduce cognitve load, use a wizard to guide people through the task, and reduce links that take people away from their ideal path.
+  when_to_use: ''
+- name: Trust study
+  url: /research-summaries/trust.html
+  source: research-summary
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: This trust study helps to better understand which Government of Canada design elements are more strongly associated with trust and confidence in the brand.
+  when_to_use: ''
+- name: Typography
+  url: /styles/typography.html
+  source: library
+  category: style
+  type:
+  - site-wide-pattern
+  - visual
+  mandatory: mandatory
+  default: true
+  description: Typography and fonts for Canada.ca
+  when_to_use: Typography for Canada.ca - <strong>Mandatory style</strong>
+- name: Underlining, bold and italics
+  url: /style-guide/#wp4-2
+  source: content-style-guide
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: When to use underline, bold and italics on Canada.ca
+  when_to_use: When to use underline, bold and italics on Canada.ca
+- name: User navigation
+  url: /specifications/information-findability/organizing-content.html#toc1
+  source: canada-ca-specifications
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: How people find tasks on Canada.ca
+  when_to_use: How people find tasks on Canada.ca
+- name: User-need categories for destination content
+  url: /specifications/information-findability/organizing-content.html#user
+  source: canada-ca-specifications
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: How people find tasks on Canada.ca
+  when_to_use: How people find tasks on Canada.ca
+- name: Using a wizard to help people get answers during COVID-19
+  url: /research-summaries/travel-restrictions-study.html
+  source: research-summary
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: This research summary explains how using a wizard helped people get answers about travel restrictions during COVID-19.
+  when_to_use: ''
+- name: Using alerts to keep news releases and web content in syn
+  url: /blog/2022/07/28/news-releases
+  source: blog-post
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: Use a temporary alert to synchronize communications when you can’t update web content at the same time a news release is published.
+  when_to_use: Use a temporary alert to synchronize communications when you can’t update web content at the same time a news release is published.
+- name: Using data to make better content
+  url: /blog/2021/02/04/data-to-action.html
+  source: blog-post
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: We wanted to share some of our most recent experiences with using data to make important content work better.
+  when_to_use: We wanted to share some of our most recent experiences with using data to make important content work better.
+- name: Using expand/collapse for making choices
+  url: /blog/2020/09/18/expand-collapse.html
+  source: blog-post
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: Using the expand/collapse design pattern to present a choice between mutually exclusive answers
+  when_to_use: Using the expand/collapse design pattern to present a choice between mutually exclusive answers
+- name: Using graphics to bridge language gaps
+  url: /blog/2020/10/21/using-graphics.html
+  source: blog-post
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: The Northwest Territories (NWT) shared how they use illustrations to make COVID-19 web content and communications products more accessible to all their communities.
+  when_to_use: The Northwest Territories (NWT) shared how they use illustrations to make COVID-19 web content and communications products more accessible to all their communities.
+- name: Using interactive checklists to simplify eligibility criteria
+  url: /blog/2020/11/12/interactive-checklists.html
+  source: blog-post
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: How interactive checklists can help people slow down and pay attention to eligibility criteria.
+  when_to_use: How interactive checklists can help people slow down and pay attention to eligibility criteria.
+- name: Wayfinding on Canada.ca
+  url: /research-summaries/wayfinding-on-canada-ca.html
+  source: research-summary
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: Examining how users navigate through Canada.ca. Results led to changes that will replace the theme and topic menu. Changes include a new footer, contextual Sign in button and a layered theme page template.
+  when_to_use: ''
+- name: Wayfinding research project improves our approach to navigation on Canada.ca
+  url: /blog/2022/12/21/wayfinding-research-project
+  source: blog-post
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: 'Explains the navigation changes coming out of the Canada.ca Wayfinding research study: replacing the theme and topic menu, new footer, a contextual Sign in button and a layered theme page template.'
+  when_to_use: 'Explains the navigation changes coming out of the Canada.ca Wayfinding research study: replacing the theme and topic menu, new footer, a contextual Sign in button and a layered theme page template.'
+- name: Weather information
+  url: /research-summaries/weather-research-summary.html
+  source: research-summary
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: Redesigning content for a primarily mobile audience means maximizing real estate. Group tasks and sub-tasks together, shorten breadcrumbs, choose the right alert style, shorten content by focusing on answers not information.
+  when_to_use: ''
+- name: Web content to support advertising or marketing campaigns
+  url: /guidance/campaigns.html
+  source: designing-content
+  category: null
+  type: []
+  mandatory: null
+  default: true
+  description: Recommendations on how to design web content that supports institutional, theme or GC-wide promotional campaigns.
+  when_to_use: When creating web content for advertising or marketing campaigns.
+- name: Who has to use the Canada.ca design
+  url: /specifications/usage-canadaca-design.html
+  source: canada-ca-specifications
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: Which institutions must use the Canada.ca design for their public-facing web presence
+  when_to_use: Which institutions must use the Canada.ca design for their public-facing web presence
+- name: Words and expressions in transition
+  url: /style-guide/#wp4-11
+  source: content-style-guide
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: Special rules for Words and expressions commonly written in 2 or more different ways (like webpage and web page)
+  when_to_use: Special rules for Words and expressions commonly written in 2 or more different ways (like webpage and web page)
+- name: Writing principles for web content
+  url: /style-guide/#toc5
+  source: content-style-guide
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: Writing principles that reflect how people read and use web content
+  when_to_use: Writing principles that reflect how people read and use web content
+- name: Writing style
+  url: /style-guide/#toc8
+  source: content-style-guide
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: Detailed rules on the formatting and style to use on Canada.ca
+  when_to_use: Detailed rules on the formatting and style to use on Canada.ca
+- name: Writing tone
+  url: /style-guide/#toc7
+  source: content-style-guide
+  category: null
+  type: []
+  mandatory: null
+  default: false
+  description: Guidelines on the right tone to use when designing content for Canada.ca
+  when_to_use: Guidelines on the right tone to use when designing content for Canada.ca
