@@ -10,6 +10,12 @@ The GCWeb theme is pinned to a commit in `_config.yml`. Update the pin deliberat
 Both builds reject custom `_plugins/` directories because the remote theme needs safe mode off.
 Images, videos and slide decks arrive in round 2.
 
+## Pattern library table
+
+1. Add a file to `en/_patterns/`.
+2. Add a `library:` block to its front matter.
+3. Run `bundle exec rake build`.
+
 ## Branch policy
 
 Open pull requests against `main`. Use `content/` for content changes, `hotfix/` for urgent fixes, and `feat/` for features. Dependabot uses `dependabot/`.

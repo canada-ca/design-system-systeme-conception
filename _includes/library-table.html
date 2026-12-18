@@ -1,0 +1,76 @@
+{%- assign library_items = site.documents | concat: site.pages -%}
+{%- capture library_rows -%}
+  {%- for document in library_items -%}
+    {%- if document.library -%}
+      {%- assign row_name = document.library.name | default: document.title -%}
+      {%- assign row_description = document.library.description | default: document.description -%}
+      {%- assign row_when = document.library.when_to_use | default: '' -%}
+      {%- assign row_source = document.library.source | default: document.library_source | default: 'library' -%}
+      {%- assign row_category = document.library.category | default: document.library_category | default: 'pattern' -%}
+      {%- assign row_default = true -%}
+      {%- if document.library_default == false -%}
+        {%- assign row_default = false -%}
+      {%- endif -%}
+      {%- if document.library.default == true or document.library.default == false -%}
+        {%- assign row_default = document.library.default -%}
+      {%- endif -%}
+      {%- assign row_url = document.url -%}
+      {%- assign url_start = row_url | slice: 0 -%}
+      {%- if url_start == '/' -%}
+        {%- assign row_href = row_url | prepend: site.origins[site.lang] -%}
+      {%- else -%}
+        {%- assign row_href = row_url -%}
+      {%- endif -%}
+      {%- capture row_types -%}
+        {%- for type_key in document.library.type -%}
+          {%- unless forloop.first -%}, {% endunless -%}
+          {{- site.data.library.types[type_key][site.lang] | escape -}}
+        {%- endfor -%}
+      {%- endcapture -%}
+__LIBRARY_ROW__{{ row_name | downcase }}__LIBRARY_CELLS__<tr>
+  <td><a href="{{ row_href | escape }}">{{ row_name | escape }}</a></td>
+  <td>{{ site.data.library.sources[row_source][site.lang] | escape }}</td>
+  <td>{{ row_description | escape }}</td>
+  <td>{{ row_when | escape }}</td>
+  <td>{{ site.data.library.categories[row_category][site.lang] | escape }}</td>
+  <td>{{ row_types }}</td>
+  <td>{{ site.data.library.mandatory[document.library.mandatory][site.lang] | escape }}</td>
+  <td>{% if row_default %}1{% else %}0{% endif %}</td>
+</tr>
+    {%- endif -%}
+  {%- endfor -%}
+  {%- for row in site.data["library-legacy"] -%}
+    {%- assign row_url = row.url -%}
+    {%- assign url_start = row_url | slice: 0 -%}
+    {%- if url_start == '/' -%}
+      {%- assign row_href = row_url | prepend: site.origins[site.lang] -%}
+    {%- else -%}
+      {%- assign row_href = row_url -%}
+    {%- endif -%}
+    {%- capture row_types -%}
+      {%- for type_key in row.type -%}
+        {%- unless forloop.first -%}, {% endunless -%}
+        {{- site.data.library.types[type_key][site.lang] | escape -}}
+      {%- endfor -%}
+    {%- endcapture -%}
+__LIBRARY_ROW__{{ row.name | downcase }}__LIBRARY_CELLS__<tr>
+  <td><a href="{{ row_href | escape }}">{{ row.name | escape }}</a></td>
+  <td>{{ site.data.library.sources[row.source][site.lang] | escape }}</td>
+  <td>{{ row.description | escape }}</td>
+  <td>{{ row.when_to_use | escape }}</td>
+  <td>{{ site.data.library.categories[row.category][site.lang] | escape }}</td>
+  <td>{{ row_types }}</td>
+  <td>{{ site.data.library.mandatory[row.mandatory][site.lang] | escape }}</td>
+  <td>{% if row.default %}1{% else %}0{% endif %}</td>
+</tr>
+  {%- endfor -%}
+{%- endcapture -%}
+{%- assign library_rows = library_rows | split: '__LIBRARY_ROW__' | sort_natural -%}
+<tbody>
+  {%- for encoded_row in library_rows -%}
+    {%- unless encoded_row == blank -%}
+      {%- assign row_parts = encoded_row | split: '__LIBRARY_CELLS__' -%}
+      {{- row_parts[1] -}}
+    {%- endunless -%}
+  {%- endfor -%}
+</tbody>
